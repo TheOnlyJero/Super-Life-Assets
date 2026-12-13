@@ -16,7 +16,7 @@ Art assets for the Super Life Minecraft mod. Folders mirror the mod's resource p
 | File | Use |
 | --- | --- |
 | `web_slinging_shoot.ogg` | Web shoot "thwip", mono. Vary the pitch in the cue for other uses. |
-| `super_strength_roar.ogg` | Play when `strength_transform_roar` starts. A short silence is built in, so the roar hits as he bursts out, about 0.45 s (3.3 s) |
+| `super_strength_roar.ogg` | Play when `strength_transform_roar` starts. A short silence is built in, so the roar hits as he bursts out, about 0.45 s (1.6 s, ends with the animation) |
 | `super_strength_transform.ogg` | Plays with `strength_transform_start` (5.0 s): leather stretching, with a bone crunch at the chest and at the legs |
 
 ## Animations (`assets/superlife/player_animations/`)
