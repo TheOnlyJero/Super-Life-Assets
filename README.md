@@ -143,6 +143,18 @@ Shield hum: reuse `sounds/magnetism_shield.ogg` as a loop while the wall or bubb
 Done in code, not in the textures: the soft glow along the wall border and bubble outline, and vanishing slowly (about 2.5 s, feet first, with a cyan glow at the fade line) instead of instantly.
 
 
+## water_mastery
+
+Not tested in game.
+
+| File | Size | Notes |
+| --- | --- | --- |
+| `textures/item/water_mastery_trident.png` | 16x16 | Inventory icon for the bound trident. |
+| `textures/item/water_mastery_trident_model.png` | 16x16 | Gold palette used by the model. |
+| `models/item/water_mastery_trident.json` | - | 3D item model for the held and thrown trident. Hand positions are untested guesses. |
+
+The code needs an item definition that shows the flat icon in the inventory and the 3D model in hand.
+
 ## Previews
 
 `previews/` holds pictures and GIFs of the assets for the Notion gallery. They are rough renders, not in-game footage, and are not part of the mod.
