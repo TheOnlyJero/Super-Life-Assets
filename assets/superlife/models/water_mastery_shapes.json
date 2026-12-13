@@ -1,0 +1,134 @@
+{
+ "note": "Shapes the code builds for water_mastery effects. Units are model pixels, 16 = 1 block. Not a loadable model.",
+ "wave": {
+  "profile_z_y_outer": [
+   [
+    -36,
+    0
+   ],
+   [
+    -24,
+    4
+   ],
+   [
+    -15,
+    12
+   ],
+   [
+    -8,
+    23
+   ],
+   [
+    0,
+    31
+   ],
+   [
+    9,
+    35
+   ],
+   [
+    17,
+    33
+   ],
+   [
+    23,
+    28
+   ],
+   [
+    25,
+    21
+   ]
+  ],
+  "profile_z_y_inner": [
+   [
+    25,
+    21
+   ],
+   [
+    20,
+    26
+   ],
+   [
+    13,
+    28
+   ],
+   [
+    8,
+    24
+   ],
+   [
+    6,
+    16
+   ],
+   [
+    8,
+    8
+   ],
+   [
+    15,
+    1
+   ],
+   [
+    20,
+    0
+   ]
+  ],
+  "curve": "Catmull-Rom through the points, 2 unit cells",
+  "width": 80,
+  "small_wave_scale": 0.45,
+  "small_wave_width": 28,
+  "ends": "open, showing the curl; height only 10 percent lower than the middle",
+  "texture_v": "0 at the lip, 1 at the base of the outer face; swap frames 0 to 3 every 0.14 s",
+  "foam": "little white squares (1 to 3 units) breaking off the top and lip"
+ },
+ "spout": {
+  "max_height": 28,
+  "sides": 10,
+  "radius": 5,
+  "base_flare": 6,
+  "flare_height": 10,
+  "wobble": 0.8,
+  "spin_radians_per_second": 3.1,
+  "texture_scroll": "upward",
+  "ground_rings": "3 flood_ring quads, radius 8 to 24, fading"
+ },
+ "splash": {
+  "quads": 8,
+  "radius_from_to": [
+   3,
+   15
+  ],
+  "height_from_to": [
+   16,
+   21
+  ],
+  "duration_seconds": 0.6,
+  "ground_ring": "flood_ring growing from radius 8 to 24, fading"
+ },
+ "flood": {
+  "ground_rings": {
+   "count": 2,
+   "radius_from_to": [
+    12,
+    62
+   ],
+   "seconds": 2.1
+  },
+  "circling_bands": [
+   {
+    "radius": 12,
+    "height": 8
+   },
+   {
+    "radius": 15,
+    "height": 19
+   },
+   {
+    "radius": 11,
+    "height": 30
+   }
+  ],
+  "band_texture": "spout",
+  "band_width": 5
+ }
+}

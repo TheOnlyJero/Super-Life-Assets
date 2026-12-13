@@ -155,6 +155,18 @@ Not tested in game.
 
 The code needs an item definition that shows the flat icon in the inventory and the 3D model in hand.
 
+Water effects (shapes and timings are in `models/water_mastery_shapes.json`):
+
+| File | Size | Notes |
+| --- | --- | --- |
+| `textures/entity/water_mastery_wave_0.png` to `_3.png` | 32x96 | Tidal wave face, 4 frames. |
+| `textures/entity/water_mastery_wave_small_0.png` to `_3.png` | 32x40 | Wave ride wave, 4 frames. |
+| `textures/entity/water_mastery_wave_foam.png` | 16x16 | Wake lines behind the wave ride. |
+| `textures/entity/water_mastery_spout.png` | 16x32 | Waterspout, and the water circling during the flood. |
+| `textures/entity/water_mastery_flood_ring.png` | 32x32 | Ground ring for the flood, spout and splash. |
+| `textures/particle/water_mastery_splash_0.png` to `_7.png` | 16x16 | Splash crown. |
+| `textures/particle/water_mastery_trail_0.png` to `_3.png` | 8x8 | Foam puffs. |
+
 ## Previews
 
 `previews/` holds pictures and GIFs of the assets for the Notion gallery. They are rough renders, not in-game footage, and are not part of the mod.
