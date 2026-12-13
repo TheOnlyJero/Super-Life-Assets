@@ -119,3 +119,11 @@ Not tested in game. Head keyframes are offsets, so add the player look direction
 | `invisibility_raise_wall` | no | 1.5 s | Raising the force wall. It starts rising at 0.42 s and is up by 0.72 s. |
 | `invisibility_cast_bubble` | no | 1.4 s | Casting the bubble. It starts growing at 0.56 s. |
 
+| File | Size | Notes |
+| --- | --- | --- |
+| `textures/entity/invisibility_wall.png` | 128x128 | Hexagon panels, tiles seamlessly. About 2 texture pixels per model pixel, scroll upward slowly. Wall is about 48 wide and 40 tall (model pixels). |
+| `textures/entity/invisibility_bubble.png` | 128x128 | Same pattern for the bubble faces, about 2.4 texture pixels per model pixel. |
+| `models/invisibility_bubble.json` | - | Shell shape: vertices, faces, radius 19, edge color and width. |
+
+Done in code, not in the textures: the soft glow along the wall border and bubble outline, and vanishing slowly (about 2.5 s, feet first, with a cyan glow at the fade line) instead of instantly.
+
