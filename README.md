@@ -89,5 +89,7 @@ Blue pulls, red pushes. Not tested in game.
 | `magnetism_hold` | yes | 2.0 s | Holding metal in the field. The object floats about 9 pixels past the hand. |
 | `magnetism_throw` | no | 0.9 s | Throwing it. Starts from the hold pose; release at 0.47 s. |
 | `magnetism_deflect` | no | 0.65 s | Backhanding something away; it bounces off at 0.17 s. |
+| `magnetism_levitate_idle` | yes | 2.4 s | Hovering. Raises the model about 8 pixels; drop the `body` position keys if the code already moves the player up. |
+| `magnetism_levitate_fly` | yes | 1.6 s | Flying forward. Raises the model about 9 pixels, same note. |
 
 Head keyframes are offsets, so add the player look direction in code.
