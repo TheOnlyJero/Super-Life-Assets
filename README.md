@@ -36,7 +36,7 @@ All loop. They expect the code to turn the player toward the surface.
 
 | Animation id | Play when |
 | --- | --- |
-| `web_wall_idle` | Holding still on a wall |
+| `web_wall_idle_left` / `web_wall_idle_right` | Stopped on a wall for about 1.5 s. Upright side perch, named for the side the wall is on. Blend in over about 5 ticks. Turns the body 90 on Y from facing the wall. |
 | `web_wall_crawl` | Moving up or down (play in reverse for down) |
 | `web_wall_side_right` / `web_wall_side_left` | Moving sideways, hand over hand |
 | `web_ceiling_idle` | Holding still under a ceiling |
