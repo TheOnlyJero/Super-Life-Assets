@@ -25,5 +25,7 @@ Player Animation Library files for web_slinging. Not tested in game yet.
 | --- | --- | --- | --- |
 | `web_swing_right` / `web_swing_left` | yes | 1.0 s | Swinging. Alternate on each new web. |
 | `web_charge_right` / `web_charge_left` | holds last frame | 1.0 s | Holding the shot. |
-| `web_release_right` / `web_release_left` | no | 0.4 s | Letting go. Starts from the full-charge pose. Alternate arms. |
-| `web_dodge_hop` / `web_dodge_flip` / `web_dodge_spin` | no | 0.5-0.6 s | Dodge. Pick at random, no repeats in a row. |
+| `web_release_right` / `web_release_left` | no | 0.6 s | Letting go. Starts from the full-charge pose. Alternate arms. |
+| `web_dodge_hop` / `web_dodge_flip` / `web_dodge_spin` | no | 0.55-0.65 s | Dodge. Pick at random, no repeats in a row. |
+
+Head keyframes are offsets: add the player look direction to the head in code, or the head stops following the camera while these play.
