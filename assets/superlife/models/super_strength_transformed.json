@@ -1,0 +1,213 @@
+{
+ "note": "Layout spec, not a loadable model. Units are model pixels, y up from the feet, front is +z, the player right side is -x. Each box stretches skin_rows of that skin part (base and outer layer).",
+ "parts": [
+  {
+   "name": "head",
+   "skin_part": "head",
+   "skin_rows": [
+    0,
+    8
+   ],
+   "center_x": 0,
+   "bottom_y": 38,
+   "center_z": 3,
+   "size": [
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "name": "chest",
+   "skin_part": "body",
+   "skin_rows": [
+    0,
+    7
+   ],
+   "center_x": 0,
+   "bottom_y": 27,
+   "center_z": 0,
+   "size": [
+    22,
+    11,
+    11
+   ]
+  },
+  {
+   "name": "waist",
+   "skin_part": "body",
+   "skin_rows": [
+    7,
+    12
+   ],
+   "center_x": 0,
+   "bottom_y": 19,
+   "center_z": 0,
+   "size": [
+    14,
+    8,
+    8
+   ]
+  },
+  {
+   "name": "right_shoulder",
+   "skin_part": "right_arm",
+   "skin_rows": [
+    0,
+    4
+   ],
+   "center_x": -14.5,
+   "bottom_y": 30,
+   "center_z": 0,
+   "size": [
+    8,
+    9,
+    9
+   ]
+  },
+  {
+   "name": "right_upper_arm",
+   "skin_part": "right_arm",
+   "skin_rows": [
+    4,
+    7
+   ],
+   "center_x": -14.5,
+   "bottom_y": 26,
+   "center_z": 0,
+   "size": [
+    6,
+    5,
+    6
+   ]
+  },
+  {
+   "name": "right_fist",
+   "skin_part": "right_arm",
+   "skin_rows": [
+    7,
+    12
+   ],
+   "center_x": -15,
+   "bottom_y": 13,
+   "center_z": 0.5,
+   "size": [
+    9,
+    14,
+    9
+   ]
+  },
+  {
+   "name": "right_thigh",
+   "skin_part": "right_leg",
+   "skin_rows": [
+    0,
+    7
+   ],
+   "center_x": -4.5,
+   "bottom_y": 11,
+   "center_z": 0,
+   "size": [
+    7.6,
+    9,
+    8
+   ]
+  },
+  {
+   "name": "right_shin",
+   "skin_part": "right_leg",
+   "skin_rows": [
+    7,
+    12
+   ],
+   "center_x": -5,
+   "bottom_y": 0,
+   "center_z": 0.5,
+   "size": [
+    9,
+    12,
+    9.5
+   ]
+  },
+  {
+   "name": "left_shoulder",
+   "skin_part": "left_arm",
+   "skin_rows": [
+    0,
+    4
+   ],
+   "center_x": 14.5,
+   "bottom_y": 30,
+   "center_z": 0,
+   "size": [
+    8,
+    9,
+    9
+   ]
+  },
+  {
+   "name": "left_upper_arm",
+   "skin_part": "left_arm",
+   "skin_rows": [
+    4,
+    7
+   ],
+   "center_x": 14.5,
+   "bottom_y": 26,
+   "center_z": 0,
+   "size": [
+    6,
+    5,
+    6
+   ]
+  },
+  {
+   "name": "left_fist",
+   "skin_part": "left_arm",
+   "skin_rows": [
+    7,
+    12
+   ],
+   "center_x": 15,
+   "bottom_y": 13,
+   "center_z": 0.5,
+   "size": [
+    9,
+    14,
+    9
+   ]
+  },
+  {
+   "name": "left_thigh",
+   "skin_part": "left_leg",
+   "skin_rows": [
+    0,
+    7
+   ],
+   "center_x": 4.5,
+   "bottom_y": 11,
+   "center_z": 0,
+   "size": [
+    7.6,
+    9,
+    8
+   ]
+  },
+  {
+   "name": "left_shin",
+   "skin_part": "left_leg",
+   "skin_rows": [
+    7,
+    12
+   ],
+   "center_x": 5,
+   "bottom_y": 0,
+   "center_z": 0.5,
+   "size": [
+    9,
+    12,
+    9.5
+   ]
+  }
+ ]
+}

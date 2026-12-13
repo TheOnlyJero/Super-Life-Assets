@@ -43,3 +43,7 @@ All loop. They expect the code to turn the player toward the surface.
 | `web_ceiling_crawl` | Moving under a ceiling |
 
 The ceiling files turn the body flat (-90 on X) and raise it 11 pixels. Adjust both if the code already rotates or moves the model.
+
+## super_strength
+
+`assets/superlife/models/super_strength_transformed.json` lays out the transformed body: 13 boxes that stretch the player's own skin. It is a spec for the code, not a loadable model.
