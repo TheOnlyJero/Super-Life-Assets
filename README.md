@@ -81,3 +81,13 @@ Blue pulls, red pushes. Not tested in game.
 | `textures/entity/magnetism_ring_pull.png` | 32x32 | Flat ring on the ground with arrows pointing in. The code shrinks it toward the player, up to about 5 blocks across, two rings half a cycle apart (1.8 s cycle). |
 | `textures/entity/magnetism_ring_push.png` | 32x32 | Same, arrows pointing out. The code grows it. |
 | `particles/magnetism_field_pull.json` / `magnetism_field_push.json` | 8x8, 4 frames | Crackle particle. Move it toward the player for pull, away for push. |
+
+### Animations (normal player model, right hand)
+
+| Animation id | Loop | Length | Play when |
+| --- | --- | --- | --- |
+| `magnetism_hold` | yes | 2.0 s | Holding metal in the field. The object floats about 9 pixels past the hand. |
+| `magnetism_throw` | no | 0.9 s | Throwing it. Starts from the hold pose; release at 0.47 s. |
+| `magnetism_deflect` | no | 0.65 s | Backhanding something away; it bounces off at 0.17 s. |
+
+Head keyframes are offsets, so add the player look direction in code.
