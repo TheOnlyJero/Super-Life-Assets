@@ -142,3 +142,7 @@ Shield hum: reuse `sounds/magnetism_shield.ogg` as a loop while the wall or bubb
 
 Done in code, not in the textures: the soft glow along the wall border and bubble outline, and vanishing slowly (about 2.5 s, feet first, with a cyan glow at the fade line) instead of instantly.
 
+
+## Previews
+
+`previews/` holds pictures and GIFs of the assets for the Notion gallery. They are rough renders, not in-game footage, and are not part of the mod.
