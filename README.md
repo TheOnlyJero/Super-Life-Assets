@@ -11,6 +11,8 @@ Art assets for the Super Life Minecraft mod. Folders mirror the mod's resource p
 | `web_slinging_overlay.png` | 16x16 | Tiling webbing drawn over a rooted target. |
 | `web_slinging_shot.png` | 32x16 | Box UV for a 5x5x5 cube. Use a cutout layer with back-face culling off. |
 
+Screen overlay: `assets/superlife/textures/misc/web_slinging_screen_overlay.png` (256x256). Draw it over a webbed player's view, stretched to the screen like the powder snow overlay. Fade it in when they get webbed and out when they break free. Use it together with the webbing overlay above.
+
 ## Sounds (`assets/superlife/sounds/`)
 
 | File | Use |
