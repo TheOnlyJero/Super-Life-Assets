@@ -17,10 +17,11 @@ Art assets for the Super Life Minecraft mod. Folders mirror the mod's resource p
 | --- | --- |
 | `web_slinging_shoot.ogg` | Web shoot "thwip", mono. Vary the pitch in the cue for other uses. |
 | `super_strength_roar.ogg` | Roar at the start of `strength_transform_roar` (3.2 s) |
+| `super_strength_transform.ogg` | Plays with `strength_transform_start` (5.0 s): grunt, leather stretching, a bone crunch as each part grows |
 
 ## Animations (`assets/superlife/player_animations/`)
 
-Player Animation Library files for web_slinging. Not tested in game yet.
+Player Animation Library files. Not tested in game yet. web_slinging is below, super_strength is in its own section.
 
 | Animation id | Loop | Length | Play when |
 | --- | --- | --- | --- |
@@ -53,9 +54,9 @@ Slim skins work too: the arm boxes keep their size and stretch the 3-pixel arm t
 
 ### Shockwave dust
 
-`particles/shockwave_dust.json` and `shockwave_flash.json`, 8x8 textures with 8 frames each (full puff to scattered bits). On impact, spawn about 500 dust puffs moving outward in a ring about 4 blocks across, lasting 0.7 to 1.5 s, plus about 130 flash puffs in the middle for 0.2 to 0.4 s. The code handles the movement.
+`particles/shockwave_dust.json` and `shockwave_flash.json`, 8x8 textures with 8 frames each (full puff to scattered bits). On impact, spawn about 500 dust puffs moving outward in a ring about 7 blocks across, lasting 0.7 to 1.5 s, plus about 130 flash puffs in the middle for 0.2 to 0.4 s. The code handles the movement.
 
-### Transform animation
+### Animations
 
 | Animation id | Play on | Length | Then |
 | --- | --- | --- | --- |
