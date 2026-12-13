@@ -134,5 +134,7 @@ Hand orbs while casting (both hands, both casts): the bubble shell at radius abo
 
 Orbs grow in over 0.2 s at about 0.15 s into the cast and shrink away over the last 0.25 s before it ends.
 
+Shield hum: reuse `sounds/magnetism_shield.ogg` as a loop while the wall or bubble is up. There is no shimmer particle.
+
 Done in code, not in the textures: the soft glow along the wall border and bubble outline, and vanishing slowly (about 2.5 s, feet first, with a cyan glow at the fade line) instead of instantly.
 
