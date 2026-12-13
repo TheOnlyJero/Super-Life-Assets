@@ -67,3 +67,13 @@ Slim skins work too: the arm boxes keep their size and stretch the 3-pixel arm t
 | `strength_smash` | Transformed model | 1.2 s | Fists hit the ground at 0.54 s: play the dust, sound and damage then. |
 
 Not tested in game. The feet are kept on the ground with `body` position keys. It also uses the `torso` bone, and per-bone scale and position. The custom model needs the same bone names.
+
+## magnetism
+
+Blue pulls, red pushes. Not tested in game.
+
+| File | Size | Use |
+| --- | --- | --- |
+| `textures/entity/magnetism_ring_pull.png` | 32x32 | Flat ring on the ground with arrows pointing in. The code shrinks it toward the player, up to about 5 blocks across, two rings half a cycle apart (1.8 s cycle). |
+| `textures/entity/magnetism_ring_push.png` | 32x32 | Same, arrows pointing out. The code grows it. |
+| `particles/magnetism_field_pull.json` / `magnetism_field_push.json` | 8x8, 4 frames | Crackle particle. Move it toward the player for pull, away for push. |
