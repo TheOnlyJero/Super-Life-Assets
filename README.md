@@ -54,7 +54,7 @@ Slim skins work too: the arm boxes keep their size and stretch the 3-pixel arm t
 
 | Animation id | Play on | Length | Then |
 | --- | --- | --- | --- |
-| `strength_transform_start` | Normal player model | 1.4 s | Swap to the transformed model at the end. Body scales up in three jumps to 1.375. |
+| `strength_transform_start` | Normal player model | 5.0 s | Swap to the transformed model at the end. Parts grow one at a time: torso, right arm, left arm, legs. |
 | `strength_transform_roar` | Transformed model | 1.2 s | Return to normal poses. |
 
-Not tested in game. Check that body scaling grows from the feet, and that the custom model uses the same bone names.
+Not tested in game. The feet are kept on the ground with `body` position keys. It also uses the `torso` bone, and per-bone scale and position. The custom model needs the same bone names.
