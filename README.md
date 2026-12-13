@@ -47,3 +47,5 @@ The ceiling files turn the body flat (-90 on X) and raise it 11 pixels. Adjust b
 ## super_strength
 
 `assets/superlife/models/super_strength_transformed.json` lays out the transformed body: 13 boxes that stretch the player's own skin. It is a spec for the code, not a loadable model.
+
+Slim skins work too: the arm boxes keep their size and stretch the 3-pixel arm texture.
