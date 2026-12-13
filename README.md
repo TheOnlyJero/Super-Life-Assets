@@ -29,3 +29,17 @@ Player Animation Library files for web_slinging. Not tested in game yet.
 | `web_dodge_hop` / `web_dodge_flip` / `web_dodge_spin` | no | 0.55-0.65 s | Dodge. Pick at random, no repeats in a row. |
 
 Head keyframes are offsets: add the player look direction to the head in code, or the head stops following the camera while these play.
+
+### Wall and ceiling
+
+All loop. They expect the code to turn the player toward the surface.
+
+| Animation id | Play when |
+| --- | --- |
+| `web_wall_idle` | Holding still on a wall |
+| `web_wall_crawl` | Moving up or down (play in reverse for down) |
+| `web_wall_side_right` / `web_wall_side_left` | Moving sideways, hand over hand |
+| `web_ceiling_idle` | Holding still under a ceiling |
+| `web_ceiling_crawl` | Moving under a ceiling |
+
+The ceiling files turn the body flat (-90 on X) and raise it 11 pixels. Adjust both if the code already rotates or moves the model.
