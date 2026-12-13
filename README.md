@@ -125,5 +125,14 @@ Not tested in game. Head keyframes are offsets, so add the player look direction
 | `textures/entity/invisibility_bubble.png` | 128x128 | Same pattern for the bubble faces, about 2.4 texture pixels per model pixel. |
 | `models/invisibility_bubble.json` | - | Shell shape: vertices, faces, radius 19, edge color and width. |
 
+Hand orbs while casting (both hands, both casts): the bubble shell at radius about 4.3 model pixels, centred on each hand, using `invisibility_bubble.png`, plus:
+
+| File | Size | Notes |
+| --- | --- | --- |
+| `textures/particle/invisibility_hand_glow.png` | 16x16 | Soft halo behind each orb, about 16 model pixels wide. |
+| `textures/particle/invisibility_hand_ring_0.png` to `_3.png` | 16x16 | Ripple ring, grows and fades, about 0.11 s per frame, 14 to 16 model pixels wide. |
+
+Orbs grow in over 0.2 s at about 0.15 s into the cast and shrink away over the last 0.25 s before it ends.
+
 Done in code, not in the textures: the soft glow along the wall border and bubble outline, and vanishing slowly (about 2.5 s, feet first, with a cyan glow at the fade line) instead of instantly.
 
