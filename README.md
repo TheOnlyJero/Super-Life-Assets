@@ -97,3 +97,16 @@ Blue pulls, red pushes. Not tested in game.
 | `magnetism_crush` | no | 1.3 s | Field Crush; the squeeze lands at 0.54 s. |
 
 Head keyframes are offsets, so add the player look direction in code.
+
+### Magnetic Shield
+
+`models/magnetism_shield.json` lists the shell: 30 corners, 12 pentagons and 20 triangles, about 5 blocks wide, centered 16 pixels above the feet and closed all around. The code draws it see-through, both sides, with a bright line along every edge.
+
+| File (`textures/entity/`) | Size | Use |
+| --- | --- | --- |
+| `magnetism_shield.png` | 128x128 | Hexagon pattern, tiles seamlessly. Map flat onto each face at about 1.7 texture pixels per model pixel. |
+| `magnetism_shield_lines.png` | 16x64 | One field line, tiles top to bottom. Wrap 8 around the shell and scroll upward. |
+| `magnetism_shield_ripple_0.png` to `_7.png` | 32x32 | Hit ripple, about 0.07 s per frame, placed where the projectile strikes. |
+
+Open it at about 0.22 s into `magnetism_shield_start`, growing over 0.3 s with a small overshoot.
+
