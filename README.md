@@ -49,3 +49,12 @@ The ceiling files turn the body flat (-90 on X) and raise it 11 pixels. Adjust b
 `assets/superlife/models/super_strength_transformed.json` lays out the transformed body: 13 boxes that stretch the player's own skin. It is a spec for the code, not a loadable model.
 
 Slim skins work too: the arm boxes keep their size and stretch the 3-pixel arm texture.
+
+### Transform animation
+
+| Animation id | Play on | Length | Then |
+| --- | --- | --- | --- |
+| `strength_transform_start` | Normal player model | 1.4 s | Swap to the transformed model at the end. Body scales up in three jumps to 1.375. |
+| `strength_transform_roar` | Transformed model | 1.2 s | Return to normal poses. |
+
+Not tested in game. Check that body scaling grows from the feet, and that the custom model uses the same bone names.
