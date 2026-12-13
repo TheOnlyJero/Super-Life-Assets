@@ -20,6 +20,7 @@ Art assets for the Super Life Minecraft mod. Folders mirror the mod's resource p
 | `super_strength_transform.ogg` | Plays with `strength_transform_start` (5.0 s): leather stretching, with a bone crunch at the chest and at the legs |
 | `magnetism_hum.ogg` | Magnetic field hum, a seamless 4 s loop. Loop it while the field is active. |
 | `magnetism_clang.ogg` | Metal clang, for when a metal object hits or is deflected (1.2 s) |
+| `magnetism_shield.ogg` | Magnetic Shield hum, a seamless loop. Loop it while the shield is up. |
 | `magnetism_metal_groan.ogg` | Metal straining, for pulling something heavy (3 s) |
 | `magnetism_metal_crack.ogg` | Metal tearing loose (1.1 s) |
 
@@ -91,5 +92,8 @@ Blue pulls, red pushes. Not tested in game.
 | `magnetism_deflect` | no | 0.65 s | Backhanding something away; it bounces off at 0.17 s. |
 | `magnetism_levitate_idle` | yes | 2.4 s | Hovering. Raises the model about 8 pixels; drop the `body` position keys if the code already moves the player up. |
 | `magnetism_levitate_fly` | yes | 1.6 s | Flying forward. Raises the model about 9 pixels, same note. |
+| `magnetism_shield_start` | holds last frame | 0.5 s | Shield opens; show the dome at about 0.22 s. |
+| `magnetism_shield_hold` | yes | 1.6 s | While the shield is up, after `_start`. |
+| `magnetism_crush` | no | 1.3 s | Field Crush; the squeeze lands at 0.54 s. |
 
 Head keyframes are offsets, so add the player look direction in code.
