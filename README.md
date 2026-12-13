@@ -20,6 +20,8 @@ Art assets for the Super Life Minecraft mod. Folders mirror the mod's resource p
 | `super_strength_transform.ogg` | Plays with `strength_transform_start` (5.0 s): leather stretching, with a bone crunch at the chest and at the legs |
 | `magnetism_hum.ogg` | Magnetic field hum, a seamless 4 s loop. Loop it while the field is active. |
 | `magnetism_clang.ogg` | Metal clang, for when a metal object hits or is deflected (1.2 s) |
+| `magnetism_metal_groan.ogg` | Metal straining, for pulling something heavy (3 s) |
+| `magnetism_metal_crack.ogg` | Metal tearing loose (1.1 s) |
 
 ## Animations (`assets/superlife/player_animations/`)
 
