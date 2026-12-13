@@ -110,3 +110,12 @@ Head keyframes are offsets, so add the player look direction in code.
 
 Open it at about 0.22 s into `magnetism_shield_start`, growing over 0.3 s with a small overshoot.
 
+## invisibility
+
+Not tested in game. Head keyframes are offsets, so add the player look direction in code.
+
+| Animation id | Loop | Length | Play when |
+| --- | --- | --- | --- |
+| `invisibility_raise_wall` | no | 1.5 s | Raising the force wall. It starts rising at 0.42 s and is up by 0.72 s. |
+| `invisibility_cast_bubble` | no | 1.4 s | Casting the bubble. It starts growing at 0.56 s. |
+
