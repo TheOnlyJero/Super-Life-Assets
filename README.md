@@ -16,6 +16,7 @@ Art assets for the Super Life Minecraft mod. Folders mirror the mod's resource p
 | File | Use |
 | --- | --- |
 | `web_slinging_shoot.ogg` | Web shoot "thwip", mono. Vary the pitch in the cue for other uses. |
+| `super_strength_roar.ogg` | Roar at the start of `strength_transform_roar` (3.2 s) |
 
 ## Animations (`assets/superlife/player_animations/`)
 
@@ -49,6 +50,10 @@ The ceiling files turn the body flat (-90 on X) and raise it 11 pixels. Adjust b
 `assets/superlife/models/super_strength_transformed.json` lays out the transformed body: 13 boxes that stretch the player's own skin. It is a spec for the code, not a loadable model.
 
 Slim skins work too: the arm boxes keep their size and stretch the 3-pixel arm texture.
+
+### Shockwave dust
+
+`particles/shockwave_dust.json` and `shockwave_flash.json`, 8x8 textures with 8 frames each (full puff to scattered bits). On impact, spawn about 500 dust puffs moving outward in a ring about 4 blocks across, lasting 0.7 to 1.5 s, plus about 130 flash puffs in the middle for 0.2 to 0.4 s. The code handles the movement.
 
 ### Transform animation
 
