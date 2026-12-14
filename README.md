@@ -202,6 +202,7 @@ Sounds (mono; add each custom one to `sounds.json` with a subtitle):
 | `textures/particle/luck_manipulation_die.png` | 14x14 | Die, bursts on casts and bonus drops. |
 | `textures/particle/luck_manipulation_coin_0.png` to `_3.png` | 12x12 | Spinning coin, vanilla gold colors. |
 | `particles/luck_manipulation_clover.json`, `_die.json`, `_coin.json` | - | Particle definitions (the code registers the types). |
+| `textures/gui/sprites/luck_manipulation_jackpot.png` + `.mcmeta` | 320x180, 32 frames | Animated Jackpot screen overlay. Draw it over the whole screen, under the HUD. |
 
 ## Previews
 
