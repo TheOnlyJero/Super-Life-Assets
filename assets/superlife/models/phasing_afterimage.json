@@ -1,0 +1,23 @@
+{
+ "count": 5,
+ "spacing_seconds": 0.06,
+ "life_seconds": 0.45,
+ "alpha": [
+  0.55,
+  0.1
+ ],
+ "tints": [
+  [
+   120,
+   240,
+   255
+  ],
+  [
+   220,
+   90,
+   230
+  ]
+ ],
+ "skin": "the player's own model and skin",
+ "glitch": "same overlay and slices"
+}
