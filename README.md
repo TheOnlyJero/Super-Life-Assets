@@ -353,6 +353,19 @@ See Sound credits at the end.
 - `textures/item/kinetic_charging_staff.png` (16x16 icon) and `kinetic_charging_staff_in_hand.png` (32x32), laid out like the vanilla spear; `items/` and `models/item/` JSON reuse `spear_in_hand`.
 - Deck and staff are bound items that cannot be lost (code).
 - Previews: `previews/kinetic_charging_cards.png`, `previews/kinetic_charging_staff.png`
+- `textures/entity/kinetic_charging_card_flying_0..3.png`: thrown card. It flies level and straight, spinning 3 turns a second.
+- `textures/particle/kinetic_charging_card_trail_0..3.png`, `kinetic_charging_card_burst_0..3.png`: trail and hit burst.
+- `textures/misc/kinetic_charging_trap_0..3.png`: cracks drawn over the charged block or item.
+- `textures/entity/kinetic_charging_staff_spin_0..3.png`: spin swirl around the staff.
+- `player_animations/kinetic_charging_{card_throw,trap_cast,staff_vault,staff_spin,pickup}.json`, `models/kinetic_charging_first_person.json`.
+- Vanilla sounds: card throw `item.book.page_turn` (pitched up); burst `entity.firework_rocket.blast`; trap `block.respawn_anchor.charge` then `entity.generic.explode`; vault `item.trident.riptide_1`; spin `entity.player.attack.sweep`; 52 Pickup quick page turns + `entity.firework_rocket.large_blast`.
+- Previews: `previews/kinetic_charging_effects.gif`, `previews/kinetic_charging_animations.mp4`
+
+## shapeshifting
+
+- `textures/entity/shapeshifting_scales.png`: blue scale side of every skin plate (wide-arm layout).
+- `models/shapeshifting_scale_flip.json`: how the plates flip, ripple, rename and change into mob shapes.
+- Preview: `previews/shapeshifting_transform.mp4`
 
 ## Sound credits
 

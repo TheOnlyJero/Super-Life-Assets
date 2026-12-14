@@ -1,0 +1,32 @@
+{
+ "texture": "superlife:textures/entity/shapeshifting_scales.png",
+ "plates": "Cut every face of the player model (base and outer layer) into 2x2 pixel plates; shift every other row by 1 pixel like bricks.",
+ "flip": {
+  "duration_seconds": 0.34,
+  "rotation_degrees": 180,
+  "axis": "horizontal, through the middle of the plate",
+  "lift_pixels": 1.1,
+  "brightness_at_edge": 1.18,
+  "easing": "smoothstep",
+  "under_plate": "dark navy #081250 while a base layer plate turns"
+ },
+ "ripple": {
+  "origin_model_pixels": [
+   0,
+   20,
+   2
+  ],
+  "start_delay_seconds": "distance_from_origin / 24 (z distance x0.8, +-1.5 px random per plate)",
+  "first_wave_at": 0.5,
+  "second_wave_at": 2.25
+ },
+ "waves": [
+  "old skin -> blue scales (outer layer plates flip away to nothing)",
+  "blue scales -> new skin"
+ ],
+ "name": {
+  "player": "take the copied player's name",
+  "mob": "no name tag"
+ },
+ "mobs": "For any mob, the blue scale plates move from the player shape to the mob shape (and back again when changing back): match plates to the mob model's faces, slide each one into place, then flip to the mob texture."
+}
