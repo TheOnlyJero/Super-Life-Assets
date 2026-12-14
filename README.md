@@ -198,6 +198,7 @@ Sounds (mono; add each custom one to `sounds.json` with a subtitle):
 | --- | --- | --- |
 | `textures/mob_effect/jinxed.png` | 18x18 | Icon for the custom Jinxed effect. |
 | `textures/particle/luck_manipulation_jinx_mark.png` | 18x18 | Same black cat, floats over jinxed targets (needs code). |
+| `textures/particle/luck_manipulation_clover.png` | 12x12 | Lucky clover, pops up when luck saves you. |
 
 ## Previews
 
