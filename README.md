@@ -250,3 +250,11 @@ Not tested in game.
 ## Previews
 
 `previews/` holds pictures and GIFs of the assets for the Notion gallery. They are rough renders, not in-game footage, and are not part of the mod.
+
+## ring_mastery
+
+| File | Size | Use |
+| --- | --- | --- |
+| `textures/entity/ring_mastery_ring.png` | 32x8 | Square ring: dark bronze with a glowing orange band. |
+| `textures/item/ring_mastery_rings_0.png` to `_10.png` | 16x16 | Inventory icon by ring count. 0 is the faded empty slot; 6 to 10 are the packed column. |
+| `models/ring_mastery_ring.json` | - | Ring shape and spacing on the arms (5 per arm, or 10 on one). |

@@ -1,0 +1,37 @@
+{
+ "note": "One square ring = 4 straight bars around the arm, lengths in model pixels. Texture ring_mastery_ring.png is 2 texels per model pixel.",
+ "texture": "superlife:textures/entity/ring_mastery_ring.png",
+ "inner_half_width": 2.45,
+ "outer_half_width": 3.3,
+ "height": 1.1,
+ "bar": {
+  "from": [
+   -3.3,
+   -0.55,
+   2.45
+  ],
+  "to": [
+   2.45,
+   0.55,
+   3.3
+  ],
+  "repeat": "4 times, turned 90 degrees around the arm"
+ },
+ "uv": {
+  "outer_face": "rows 0-2 (row 1 glows, full bright)",
+  "top_and_bottom": "rows 3-4",
+  "other_faces": "row 2",
+  "u": "2 texels per model pixel along the bar, offset 5 texels per bar, wraps at 16"
+ },
+ "on_arm": {
+  "up_to_5": {
+   "first_above_hand_end": 1.0,
+   "spacing": 2.35
+  },
+  "6_to_10": {
+   "first_above_hand_end": 0.8,
+   "spacing": 1.14
+  }
+ },
+ "inventory_icon": "textures/item/ring_mastery_rings_<n>.png, n = rings currently held in that stack (0 = all thrown)"
+}
