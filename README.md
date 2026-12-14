@@ -171,6 +171,7 @@ Player animations (Player Animation Library, `assets/superlife/player_animations
 
 | Animation id | Loop | Length | Play when |
 |---|---|---|---|
+| `water_mastery_trident_idle` | yes | 4.0 s | Standing still with the trident in hand. Stop it when the player moves. |
 | `water_mastery_trident_throw` | no | 0.95 s | Trident is thrown. Spawn it at 0.46 s. |
 | `water_mastery_trident_recall` | no | 1.15 s | Recall. The trident should reach the hand at 0.55 s. |
 | `water_mastery_waterspout` | hold | 1.0 s | Waterspout tap launch. Lift off at about 0.3 s. |
