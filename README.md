@@ -226,6 +226,14 @@ Sounds (mono; add the custom one to `sounds.json` with a subtitle):
 | vanilla `entity.arrow.hit` (pitched up) | Ricochet. |
 | `luck_manipulation_jackpot.ogg` | Jackpot, about 1.2 s into the animation (2.7 s). |
 
+## wood_manipulation
+
+Not tested in game.
+
+| File | Size | Notes |
+| --- | --- | --- |
+| `textures/entity/wood_manipulation_bark_overlay.png` | 64x64 | Bark and vines worn over the player's own skin. Base-layer skin UV; draw it on a slightly bigger player model. |
+
 ## Previews
 
 `previews/` holds pictures and GIFs of the assets for the Notion gallery. They are rough renders, not in-game footage, and are not part of the mod.
