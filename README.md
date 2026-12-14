@@ -325,6 +325,14 @@ Previews: `previews/lycanthropy_blood_scent.mp4`, `previews/lycanthropy_blood_mo
 
 See Sound credits at the end.
 
+## light_manipulation
+
+- `textures/item/light_manipulation_daggers_0..4.png`: 16x16 dagger item icons, by daggers left (0 = empty outline). Flat item, no 3D model.
+- The item is bound to its owner and cannot be lost (code).
+- Glow (code): render the daggers full-bright in first and third person, and have the player and daggers cast dynamic light.
+- The texture is upright, so the held item needs its own display rotation.
+- Preview: `previews/light_manipulation_daggers.png`
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.
