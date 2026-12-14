@@ -216,6 +216,16 @@ Player animations (not tested in game):
 
 Dodges reuse the `web_dodge_*` animations.
 
+Sounds (mono; add the custom one to `sounds.json` with a subtitle):
+
+| Sound | Play when |
+|---|---|
+| vanilla `entity.experience_orb.pickup` | Luck saves you. |
+| vanilla `entity.cat.hiss` | Jinx. |
+| vanilla `item.trident.riptide_1` | Lucky leap. |
+| vanilla `entity.arrow.hit` (pitched up) | Ricochet. |
+| `luck_manipulation_jackpot.ogg` | Jackpot, about 1.2 s into the animation (2.7 s). |
+
 ## Previews
 
 `previews/` holds pictures and GIFs of the assets for the Notion gallery. They are rough renders, not in-game footage, and are not part of the mod.
