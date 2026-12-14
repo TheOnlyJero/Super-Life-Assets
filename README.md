@@ -323,4 +323,31 @@ Previews: `previews/lycanthropy_blood_scent.mp4`, `previews/lycanthropy_blood_mo
 | `sounds/lycanthropy_blood_moon.ogg` | 31 s, mono, seamless loop while the blood moon is up. |
 | vanilla `entity.warden.heartbeat` | Blood scent. Only the werewolf hears it. |
 
-Source files (Freesound): "lake monster 27" by debsound (#332487) and "ominous background loop 93.2bpm" by notsoreal (#845552). Licences not checked yet.
+See Sound credits at the end.
+
+## Sound credits
+
+All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.
+
+| Mod sound (`.ogg`) | Original | Author | Source | Licence |
+| --- | --- | --- | --- | --- |
+| lycanthropy_blood_moon | "ominous background loop 932bpm" | notsoreal | https://freesound.org/s/845552/ | CC BY 4.0 |
+| lycanthropy_pounce | "Lake Monster 27" | Debsound | https://freesound.org/s/332487/ | CC BY-NC 4.0 |
+| invisibility_fade_in, invisibility_fade_out | "11342 breath ghost vanish" | Robinhood76 | https://freesound.org/s/670185/ | CC BY-NC 4.0 |
+| magnetism_hum | "motor industrial turbine hum metal vibrate2" | kyles | https://freesound.org/s/453475/ | CC0 |
+| magnetism_shield | "EnergyShield" | Beussa | https://freesound.org/s/659967/ | CC0 |
+| super_strength_transform | "Leather Being Stretched - Foley" | tothrec2 | https://freesound.org/s/596540/ | CC0 |
+| super_strength_transform | "Leather Creak / Stretching" | IENBA | https://freesound.org/s/536187/ | CC0 |
+| super_strength_transform | "DeathCrunch Gore SFX Blood and Bone" | AKkingStudio | https://freesound.org/s/784768/ | CC0 |
+| lycanthropy_growl | werewolf growl (511303) | dragon-studio | Pixabay | Pixabay Content License |
+| lycanthropy_howl | wolf howl (140235) | universfield | Pixabay | Pixabay Content License |
+| lycanthropy_slash | sword slash 01 (266296) | u_xjrmmgxfru | Pixabay | Pixabay Content License |
+| magnetism_clang | ks motion metal hit (351564) | alexis_gaming_cam | Pixabay | Pixabay Content License |
+| magnetism_metal_groan | groaning metal (511322) | dragon-studio | Pixabay | Pixabay Content License |
+| magnetism_metal_crack | metal crack (606770) | tutmozis | Pixabay | Pixabay Content License |
+| water_mastery_tidal_wave, water_mastery_flood_slam | ocean waves (266187) | missywhimsyart | Pixabay | Pixabay Content License |
+| luck_manipulation_jackpot | slot machine coin payout 1 (188227) | floraphonic | Pixabay | Pixabay Content License |
+| super_strength_roar | Hulk roar | unknown | unknown | no licence known |
+| web_slinging_shoot | Spider-Man web thwip | unknown | unknown | no licence known |
+
+Licences: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
