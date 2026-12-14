@@ -341,6 +341,9 @@ See Sound credits at the end.
 - `textures/entity/light_manipulation_living_light_0..3.png`: 64x64 glow overlay for the ultimate, drawn full-bright over any skin (loop the frames).
 - Ultimate (code): soft white-cyan halo, about 4 daggers (single dagger texture) circling the player and firing in fans; allies healing use the cleanse particle.
 - Preview: `previews/light_manipulation_ultimate.gif`
+- `player_animations/light_manipulation_{throw,purify,purify_self,flash,living_light_start,living_light_float,living_light_volley}.json`: third-person animations. The dagger leaves the hand about 0.3 s into the throw.
+- `models/light_manipulation_first_person.json`: first-person arm spec for the code (not converted for any library).
+- Preview: `previews/light_manipulation_animations.mp4`
 
 ## Sound credits
 
