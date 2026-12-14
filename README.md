@@ -167,6 +167,20 @@ Water effects (shapes and timings are in `models/water_mastery_shapes.json`):
 | `textures/particle/water_mastery_splash_0.png` to `_7.png` | 16x16 | Splash crown. |
 | `textures/particle/water_mastery_trail_0.png` to `_3.png` | 8x8 | Foam puffs. |
 
+Player animations (Player Animation Library, `assets/superlife/player_animations/`, not tested in game):
+
+| Animation id | Loop | Length | Play when |
+|---|---|---|---|
+| `water_mastery_trident_throw` | no | 0.95 s | Trident is thrown. Spawn it at 0.46 s. |
+| `water_mastery_trident_recall` | no | 1.15 s | Recall. The trident should reach the hand at 0.55 s. |
+| `water_mastery_waterspout` | hold | 1.0 s | Waterspout tap launch. Lift off at about 0.3 s. |
+| `water_mastery_wave_ride` | yes | 1.6 s | Holding the waterspout to ride the wave. |
+| `water_mastery_torpedo` | yes | 0.8 s | Torpedo dash in water. |
+| `water_mastery_tidal_wave` | no | 1.45 s | Tidal wave cast. Spawn the wave at 0.72 s. |
+| `water_mastery_flood_slam` | no | 1.9 s | King's flood. The trident hits the ground at 0.64 s. |
+
+Head keyframes are offsets: add the look direction in code.
+
 ## Previews
 
 `previews/` holds pictures and GIFs of the assets for the Notion gallery. They are rough renders, not in-game footage, and are not part of the mod.
