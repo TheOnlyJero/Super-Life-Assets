@@ -251,8 +251,8 @@
  "shake": "side offset sin(t*47)*0.35*shake pixels, extra rotation sin(t*39)*2.2*shake degrees",
  "effects": {
   "shirt_shreds": "3.0 to 3.8: about 46 small pieces in the shirt's colours fly off and fall",
-  "fur_burst": "4.3: about 90 fur tufts fly out from the chest, with a ring of dust at the feet and a short warm flash",
-  "none": "No glowing eyes and no howl rings."
+  "fur_burst": "4.3: about 90 fur tufts fly out from the chest, with a ring of dust at the feet",
+  "none": "No glowing eyes, no howl rings, no screen flash and no edge darkening."
  },
  "sounds": [
   {

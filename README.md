@@ -297,3 +297,9 @@ Preview: `previews/lycanthropy_transform.mp4` (a mock-up, not in-game footage). 
 | `sounds/lycanthropy_slash.ogg` | 0.4 s, mono. Claw attacks. |
 
 Preview: `previews/lycanthropy_animations.mp4` (a mock-up, not in-game footage). The claw sweep reuses the vanilla sweep attack particle.
+
+### First person
+
+`models/lycanthropy_first_person.json` holds the arm positions and timings: idle, walk, run, claw_right, claw_left, claw_slam, transform and change_back. It uses the werewolf model and textures, so each variant has matching arms. No screen flash or edge darkening.
+
+Preview: `previews/lycanthropy_first_person.mp4` (a mock-up with an empty offhand, not in-game footage).
