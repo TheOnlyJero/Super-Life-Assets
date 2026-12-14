@@ -367,7 +367,17 @@ See Sound credits at the end.
 - `models/shapeshifting_scale_flip.json`: how the plates flip, ripple, rename, change into mob shapes and carry held items.
 - `player_animations/shapeshifting_{copy,decoy,perfect_copy}.json`, `models/shapeshifting_first_person.json`.
 - `textures/particle/shapeshifting_decoy_puff_0..3.png`: puff when the decoy runs off.
+- Vanilla sounds: scale flip `entity.armadillo.scute_drop` repeated with the ripple (lower pitch to change back); decoy `entity.illusioner.mirror_move`; Perfect Copy `entity.illusioner.cast_spell` then the flip sound; mob forms use the mob's own sounds.
 - Previews: `previews/shapeshifting_transform.mp4`, `shapeshifting_animations.mp4`, `shapeshifting_mob_morph.mp4`, `shapeshifting_heroes.mp4`, `shapeshifting_held_items.mp4`
+
+## HUD bars (`assets/superlife/textures/gui/sprites/`)
+
+All 162x5 (main bar size). `superpower_bar_<name>` is the empty frame, `superpower_bar_full_<name>` the fill.
+
+- `magnetism`: split bar, pull (blue) left, push (red) right, gray separator at x 79..82. One shared energy: draw both halves outward from the separator, `round(79 * energy)` px each.
+- `phasing`: Overload, animated fill (16 frames, `.mcmeta`). Fill left to right; magenta starts at 75%.
+- `rings`: ten links. Fill one whole link at a time: width for n links is `round(n * 16.1) + 1` px (0 px for none).
+- Preview: `previews/hud_bars.gif`
 
 ## Sound credits
 
