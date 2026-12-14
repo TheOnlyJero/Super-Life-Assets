@@ -233,6 +233,14 @@ Not tested in game.
 | File | Size | Notes |
 | --- | --- | --- |
 | `textures/entity/wood_manipulation_bark_overlay.png` | 64x64 | Bark and vines worn over the player's own skin. Base-layer skin UV; draw it on a slightly bigger player model. |
+| `textures/entity/wood_manipulation_vine_arm.png` | 32x16 | Vine arm: bark in the left half, green vine in the right. |
+| `models/wood_manipulation_vine_arm.json` | - | Vine arm shape: strands of straight square pieces (code builds it from the fist to the target). |
+| `textures/particle/wood_manipulation_leaf.png` | 8x8 | Leaves on the vine arm. |
+| `textures/entity/wood_manipulation_root.png` | 16x16 | Bark for the root cage pieces. |
+| `textures/entity/wood_manipulation_root_ground.png` | 64x64 | Roots spreading on the ground (4 x 4 blocks). |
+| `textures/particle/wood_manipulation_root_chip_0.png` to `_3.png` | 8x8 | Splinters when roots burst out. |
+| `models/wood_manipulation_root_cage.json` | - | Root cage shape and timing. |
+| `particles/wood_manipulation_leaf.json`, `_root_chip.json` | - | Particle definitions. |
 
 ## Previews
 

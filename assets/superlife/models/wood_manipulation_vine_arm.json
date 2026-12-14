@@ -1,0 +1,103 @@
+{
+ "length": 80,
+ "segment": 9.0,
+ "wrap_segment": 5.0,
+ "strands": [
+  {
+   "phase": 0.0,
+   "twist": 1.1,
+   "radius": 1.8,
+   "spread": 7,
+   "curl": 1.4,
+   "start": 0.0,
+   "end": 1.0,
+   "thick": [
+    4.6,
+    1.2
+   ],
+   "texture": "bark"
+  },
+  {
+   "phase": 0.3333333333333333,
+   "twist": 1.1,
+   "radius": 1.8,
+   "spread": 8,
+   "curl": -1.2,
+   "start": 0.0,
+   "end": 0.95,
+   "thick": [
+    4.6,
+    1.2
+   ],
+   "texture": "bark"
+  },
+  {
+   "phase": 0.6666666666666666,
+   "twist": 1.1,
+   "radius": 1.8,
+   "spread": 6,
+   "curl": 1.6,
+   "start": 0.0,
+   "end": 0.9,
+   "thick": [
+    4.6,
+    1.2
+   ],
+   "texture": "bark"
+  },
+  {
+   "phase": 0.15,
+   "twist": 0.9,
+   "radius": 2.0,
+   "spread": 11,
+   "curl": 1.6,
+   "start": 0.45,
+   "end": 0.88,
+   "thick": [
+    2.5,
+    0.9
+   ],
+   "texture": "bark"
+  },
+  {
+   "phase": 0.65,
+   "twist": 0.8,
+   "radius": 2.0,
+   "spread": 10,
+   "curl": -1.6,
+   "start": 0.55,
+   "end": 0.93,
+   "thick": [
+    2.5,
+    0.9
+   ],
+   "texture": "bark"
+  },
+  {
+   "phase": 0.5,
+   "twist": -1.4,
+   "radius": 3.1,
+   "spread": 3,
+   "curl": 1.0,
+   "start": 0.02,
+   "end": 0.72,
+   "thick": [
+    1.2,
+    0.9
+   ],
+   "texture": "vine"
+  }
+ ],
+ "leaves_on_vine_at": [
+  0.12,
+  0.26,
+  0.4,
+  0.52,
+  0.64
+ ],
+ "spread_starts": 0.55,
+ "grab": {
+  "wrap_starts": 0.74,
+  "ring_radius": 7
+ }
+}

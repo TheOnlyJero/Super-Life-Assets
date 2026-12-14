@@ -1,0 +1,63 @@
+{
+ "note": "lengths in model pixels (16 = 1 block), centred on the trapped mob. Each root is a few straight square pieces.",
+ "height": 36,
+ "ring_radius": 12,
+ "bulge": 0.3,
+ "close_at_top": 0.7,
+ "pieces_per_root": 4,
+ "thick": [
+  5.4,
+  2.0
+ ],
+ "roots": [
+  {
+   "angle": 0,
+   "twist": -52,
+   "height": 1.0,
+   "delay": 0
+  },
+  {
+   "angle": 68,
+   "twist": 58,
+   "height": 0.88,
+   "delay": 0.14
+  },
+  {
+   "angle": 120,
+   "twist": -64,
+   "height": 0.96,
+   "delay": 0.07
+  },
+  {
+   "angle": 188,
+   "twist": 52,
+   "height": 1.0,
+   "delay": 0
+  },
+  {
+   "angle": 240,
+   "twist": -58,
+   "height": 0.88,
+   "delay": 0.14
+  },
+  {
+   "angle": 308,
+   "twist": 64,
+   "height": 0.96,
+   "delay": 0.07
+  }
+ ],
+ "side_branches": {
+  "start": 0.5,
+  "turn": 50,
+  "rise": 0.2,
+  "pieces": 2,
+  "thick": [
+   3.0,
+   1.6
+  ]
+ },
+ "grow_seconds": 0.55,
+ "hold_seconds": 3.0,
+ "retract_seconds": 0.35
+}
