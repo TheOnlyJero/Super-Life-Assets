@@ -264,3 +264,14 @@ Not tested in game.
 | `textures/particle/ring_mastery_impact_0.png` to `_5.png` | 32x32 | Ring hit burst, about 0.06 s per frame, full bright, roughly 26 model pixels wide. |
 | `particles/ring_mastery_impact.json` | - | Impact particle definition. |
 | `player_animations/ring_mastery_*.json` | - | Idle, punch combo, throw, catch, shield, dash strike, ground slam, meteor kick, barrage, whip sweep, step jump and arena cast. Only `idle` and `shield` loop. Dashes and jumps need movement in code. |
+
+## lycanthropy
+
+`models/lycanthropy_werewolf.json` lays out the werewolf body (spec for the code, not a loadable model).
+
+| File | Notes |
+| --- | --- |
+| `textures/entity/lycanthropy_werewolf_<variant>.png` | 128x64. pale, ashen, black, chestnut, rusty, snowy, spotted, striped, woods. Same layout, only swap the texture. |
+| `textures/entity/lycanthropy_pants_rips.png` | 16x16. Tears for the player's own pants. |
+
+The variant is set by the biome of the first transformation and stays. Previews: `previews/lycanthropy_werewolf.png`, `previews/lycanthropy_variants.png`. Not tested in game.

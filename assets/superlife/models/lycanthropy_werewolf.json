@@ -1,0 +1,764 @@
+{
+ "note": "Werewolf body. Units are model pixels, 16 = 1 block. y is up from the feet, the face points to +z, the player's right is -x. origin = lowest corner of the box before rotation; rotation is in degrees around pivot; a negative x rotation swings the bottom of a box forward. uv uses the standard Minecraft box layout. Zero-width boxes are flat planes. Spec for the code, not a loadable model. Not tested in game.",
+ "texture_size": [
+  128,
+  64
+ ],
+ "textures": {
+  "pale": "textures/entity/lycanthropy_werewolf_pale.png",
+  "ashen": "textures/entity/lycanthropy_werewolf_ashen.png",
+  "black": "textures/entity/lycanthropy_werewolf_black.png",
+  "chestnut": "textures/entity/lycanthropy_werewolf_chestnut.png",
+  "rusty": "textures/entity/lycanthropy_werewolf_rusty.png",
+  "snowy": "textures/entity/lycanthropy_werewolf_snowy.png",
+  "spotted": "textures/entity/lycanthropy_werewolf_spotted.png",
+  "striped": "textures/entity/lycanthropy_werewolf_striped.png",
+  "woods": "textures/entity/lycanthropy_werewolf_woods.png"
+ },
+ "pants": "Parts with player_leg_skin_rows have no atlas texture: stretch those rows of the player's own leg skin over the box, open at the bottom. textures/entity/lycanthropy_pants_rips.png marks torn pixels (transparent). Parts taller than 3 pixels also lose floor(hem[column]/3) rows at the hem.",
+ "hem": [
+  5,
+  4,
+  2,
+  0,
+  1,
+  4,
+  6,
+  3,
+  1,
+  0,
+  2,
+  5,
+  6,
+  3,
+  1,
+  2
+ ],
+ "parts": [
+  {
+   "name": "waist",
+   "group": "body",
+   "origin": [
+    -4.0,
+    16.5,
+    -4.0
+   ],
+   "size": [
+    8.0,
+    9.0,
+    6.0
+   ],
+   "pivot": [
+    0.0,
+    18.5,
+    -1.0
+   ],
+   "rotation": [
+    8.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0,
+   "uv": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "chest",
+   "group": "body",
+   "origin": [
+    -6.0,
+    23.0,
+    -4.5
+   ],
+   "size": [
+    12.0,
+    11.0,
+    9.0
+   ],
+   "pivot": [
+    0.0,
+    28.5,
+    0.0
+   ],
+   "rotation": [
+    38.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0,
+   "uv": [
+    28,
+    0
+   ]
+  },
+  {
+   "name": "head",
+   "group": "head",
+   "origin": [
+    -4.0,
+    31.5,
+    3.5
+   ],
+   "size": [
+    8.0,
+    6.0,
+    7.0
+   ],
+   "pivot": [
+    0.0,
+    1.5,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0,
+   "uv": [
+    70,
+    0
+   ]
+  },
+  {
+   "name": "muzzle",
+   "group": "head",
+   "origin": [
+    -2.0,
+    31.5,
+    10.5
+   ],
+   "size": [
+    4.0,
+    3.0,
+    4.0
+   ],
+   "pivot": [
+    0.0,
+    1.5,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0,
+   "uv": [
+    100,
+    0
+   ]
+  },
+  {
+   "name": "ear_right",
+   "group": "head",
+   "origin": [
+    -4.0,
+    37.5,
+    6.0
+   ],
+   "size": [
+    2.0,
+    3.0,
+    1.0
+   ],
+   "pivot": [
+    0.0,
+    1.5,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0,
+   "uv": [
+    116,
+    0
+   ]
+  },
+  {
+   "name": "whiskers_right",
+   "group": "head",
+   "origin": [
+    -4.15,
+    30.5,
+    7.0
+   ],
+   "size": [
+    0.0,
+    4.0,
+    4.0
+   ],
+   "pivot": [
+    0.0,
+    1.5,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0,
+   "uv": [
+    0,
+    20
+   ]
+  },
+  {
+   "name": "ear_left",
+   "group": "head",
+   "origin": [
+    2.0,
+    37.5,
+    6.0
+   ],
+   "size": [
+    2.0,
+    3.0,
+    1.0
+   ],
+   "pivot": [
+    0.0,
+    1.5,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0,
+   "uv": [
+    8,
+    20
+   ]
+  },
+  {
+   "name": "whiskers_left",
+   "group": "head",
+   "origin": [
+    4.15,
+    30.5,
+    7.0
+   ],
+   "size": [
+    0.0,
+    4.0,
+    4.0
+   ],
+   "pivot": [
+    0.0,
+    1.5,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0,
+   "uv": [
+    0,
+    20
+   ]
+  },
+  {
+   "name": "right_arm",
+   "group": "right_arm",
+   "origin": [
+    -10.1,
+    18.5,
+    -0.5
+   ],
+   "size": [
+    4.0,
+    14.0,
+    5.0
+   ],
+   "pivot": [
+    -8.1,
+    31.5,
+    2.0
+   ],
+   "rotation": [
+    -4.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0,
+   "uv": [
+    14,
+    20
+   ]
+  },
+  {
+   "name": "right_shoulder",
+   "group": "right_arm",
+   "origin": [
+    -11.6,
+    23.5,
+    -1.5
+   ],
+   "size": [
+    7.0,
+    9.0,
+    7.0
+   ],
+   "pivot": [
+    -8.1,
+    31.5,
+    2.0
+   ],
+   "rotation": [
+    -4.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0,
+   "uv": [
+    32,
+    20
+   ]
+  },
+  {
+   "name": "right_hand",
+   "group": "right_arm",
+   "origin": [
+    -10.6,
+    13.5,
+    -0.5
+   ],
+   "size": [
+    5.0,
+    6.0,
+    6.0
+   ],
+   "pivot": [
+    -8.1,
+    31.5,
+    2.0
+   ],
+   "rotation": [
+    -4.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0,
+   "uv": [
+    60,
+    20
+   ]
+  },
+  {
+   "name": "left_arm",
+   "group": "left_arm",
+   "origin": [
+    6.1,
+    18.5,
+    -0.5
+   ],
+   "size": [
+    4.0,
+    14.0,
+    5.0
+   ],
+   "pivot": [
+    8.1,
+    31.5,
+    2.0
+   ],
+   "rotation": [
+    -4.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0,
+   "uv": [
+    14,
+    20
+   ]
+  },
+  {
+   "name": "left_shoulder",
+   "group": "left_arm",
+   "origin": [
+    4.6,
+    23.5,
+    -1.5
+   ],
+   "size": [
+    7.0,
+    9.0,
+    7.0
+   ],
+   "pivot": [
+    8.1,
+    31.5,
+    2.0
+   ],
+   "rotation": [
+    -4.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0,
+   "uv": [
+    32,
+    20
+   ]
+  },
+  {
+   "name": "left_hand",
+   "group": "left_arm",
+   "origin": [
+    5.6,
+    13.5,
+    -0.5
+   ],
+   "size": [
+    5.0,
+    6.0,
+    6.0
+   ],
+   "pivot": [
+    8.1,
+    31.5,
+    2.0
+   ],
+   "rotation": [
+    -4.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0,
+   "uv": [
+    60,
+    20
+   ]
+  },
+  {
+   "name": "right_thigh",
+   "group": "right_leg",
+   "origin": [
+    -6.3,
+    8.5,
+    -4.5
+   ],
+   "size": [
+    5.0,
+    11.0,
+    6.0
+   ],
+   "pivot": [
+    -3.8,
+    19.0,
+    -1.5
+   ],
+   "rotation": [
+    -42.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0,
+   "uv": [
+    82,
+    20
+   ]
+  },
+  {
+   "name": "right_thigh_pants",
+   "group": "right_leg",
+   "origin": [
+    -6.3,
+    12.0,
+    -4.5
+   ],
+   "size": [
+    5.0,
+    7.0,
+    6.0
+   ],
+   "pivot": [
+    -3.8,
+    19.0,
+    -1.5
+   ],
+   "rotation": [
+    -42.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0.3,
+   "player_leg_skin_rows": [
+    0,
+    9
+   ]
+  },
+  {
+   "name": "right_shin",
+   "group": "right_leg",
+   "origin": [
+    -5.8,
+    0.569,
+    3.191
+   ],
+   "size": [
+    4.0,
+    12.0,
+    4.0
+   ],
+   "pivot": [
+    -3.8,
+    11.569,
+    5.191
+   ],
+   "rotation": [
+    30.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0,
+   "uv": [
+    104,
+    20
+   ]
+  },
+  {
+   "name": "right_foot",
+   "group": "right_leg",
+   "origin": [
+    -6.3,
+    0.0,
+    -2.0
+   ],
+   "size": [
+    5.0,
+    3.0,
+    9.0
+   ],
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0,
+   "uv": [
+    0,
+    39
+   ]
+  },
+  {
+   "name": "left_thigh",
+   "group": "left_leg",
+   "origin": [
+    1.3,
+    8.5,
+    -4.5
+   ],
+   "size": [
+    5.0,
+    11.0,
+    6.0
+   ],
+   "pivot": [
+    3.8,
+    19.0,
+    -1.5
+   ],
+   "rotation": [
+    -42.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0,
+   "uv": [
+    82,
+    20
+   ]
+  },
+  {
+   "name": "left_thigh_pants",
+   "group": "left_leg",
+   "origin": [
+    1.3,
+    12.0,
+    -4.5
+   ],
+   "size": [
+    5.0,
+    7.0,
+    6.0
+   ],
+   "pivot": [
+    3.8,
+    19.0,
+    -1.5
+   ],
+   "rotation": [
+    -42.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0.3,
+   "player_leg_skin_rows": [
+    0,
+    9
+   ]
+  },
+  {
+   "name": "left_shin",
+   "group": "left_leg",
+   "origin": [
+    1.8,
+    0.569,
+    3.191
+   ],
+   "size": [
+    4.0,
+    12.0,
+    4.0
+   ],
+   "pivot": [
+    3.8,
+    11.569,
+    5.191
+   ],
+   "rotation": [
+    30.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0,
+   "uv": [
+    104,
+    20
+   ]
+  },
+  {
+   "name": "left_foot",
+   "group": "left_leg",
+   "origin": [
+    1.3,
+    0.0,
+    -2.0
+   ],
+   "size": [
+    5.0,
+    3.0,
+    9.0
+   ],
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0,
+   "uv": [
+    0,
+    39
+   ]
+  },
+  {
+   "name": "pelvis_pants",
+   "group": "body",
+   "origin": [
+    -4.0,
+    17.0,
+    -4.0
+   ],
+   "size": [
+    8.0,
+    2.0,
+    6.0
+   ],
+   "pivot": [
+    0.0,
+    18.5,
+    -1.0
+   ],
+   "rotation": [
+    8.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0.5,
+   "player_leg_skin_rows": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "tail",
+   "group": "tail",
+   "origin": [
+    -2.5,
+    18.5,
+    -14.0
+   ],
+   "size": [
+    5.0,
+    4.0,
+    10.0
+   ],
+   "pivot": [
+    0.0,
+    20.5,
+    -4.0
+   ],
+   "rotation": [
+    -46.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0,
+   "uv": [
+    28,
+    39
+   ]
+  },
+  {
+   "name": "tail_end",
+   "group": "tail",
+   "origin": [
+    -2.5,
+    18.5,
+    -19.0
+   ],
+   "size": [
+    5.0,
+    4.0,
+    5.0
+   ],
+   "pivot": [
+    0.0,
+    20.5,
+    -4.0
+   ],
+   "rotation": [
+    -46.0,
+    0.0,
+    0.0
+   ],
+   "inflate": 0,
+   "uv": [
+    58,
+    39
+   ]
+  }
+ ]
+}
