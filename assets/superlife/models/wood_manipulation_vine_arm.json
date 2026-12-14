@@ -98,6 +98,13 @@
  "spread_starts": 0.55,
  "grab": {
   "wrap_starts": 0.74,
-  "ring_radius": 7
+  "ring_radius": 7,
+  "ring_step": 3.2
+ },
+ "size_from_mob": {
+  "note": "w and h = mob hitbox width and height in model pixels. Suggestion, not decided: hold golem-sized mobs and bosses in place instead of pulling them.",
+  "ring_radius": "max(3.5, w*0.5 + 1.8)",
+  "ring_step": "clamp(h*0.11, 1.2, 5.0), vertical gap between the tendril loops",
+  "aim_height": "h * 0.55"
  }
 }

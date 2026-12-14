@@ -59,5 +59,15 @@
  },
  "grow_seconds": 0.55,
  "hold_seconds": 3.0,
- "retract_seconds": 0.35
+ "retract_seconds": 0.35,
+ "size_from_mob": {
+  "note": "w and h = mob hitbox width and height in model pixels (16 = 1 block). These replace the fixed values above. Scale piece counts, never stretch textures.",
+  "ring_radius": "max(6, w*0.5 + 7)",
+  "height": "max(16, h + 5)",
+  "roots": "clamp(round((w + 14) / 3.7), 5, 10), spaced 360/roots degrees",
+  "pieces_per_root": "clamp(round((h + 5) / 9), 3, 6)",
+  "thick_base": "clamp(3 + h*0.07, 3.6, 6.6)",
+  "thick_tip": "clamp(1.2 + h*0.022, 1.4, 2.6)",
+  "side_branch_thick": "[3.0, 1.6] * thick_base / 5.4"
+ }
 }

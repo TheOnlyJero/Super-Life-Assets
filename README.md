@@ -235,7 +235,7 @@ Not tested in game.
 | `textures/entity/wood_manipulation_bark_overlay.png` | 64x64 | Bark and vines worn over the player's own skin. Base-layer skin UV; draw it on a slightly bigger player model. |
 | `textures/entity/wood_manipulation_vine_arm.png` | 32x16 | Vine arm: bark in the left half, green vine in the right. |
 | `models/wood_manipulation_vine_arm.json` | - | Vine arm shape: strands of straight square pieces (code builds it from the fist to the target). |
-| `textures/particle/wood_manipulation_leaf.png` | 8x8 | Leaves on the vine arm. |
+| (vanilla `leaf_0` to `leaf_11`) | 5x5 | Falling leaves on the vine arm, grow and regrow. Tinted oak green (#77AB2F) in code. |
 | `textures/entity/wood_manipulation_root.png` | 16x16 | Bark for the root cage pieces. |
 | `textures/entity/wood_manipulation_root_ground.png` | 64x64 | Roots spreading on the ground (4 x 4 blocks). |
 | `textures/particle/wood_manipulation_root_chip_0.png` to `_3.png` | 8x8 | Splinters when roots burst out. |
@@ -245,6 +245,7 @@ Not tested in game.
 | `textures/particle/wood_manipulation_spore_0.png` to `_2.png` | 8x8 | Tiny golden spores inside the cocoon. |
 | `particles/wood_manipulation_spore.json` | - | Spore particle definition. |
 | (vanilla `oak_sapling`) | - | Regrow uses the vanilla oak sapling, so there is no custom texture. |
+| `player_animations/wood_manipulation_vine_grab.json`, `_grow`, `_root_cage`, `_cocoon_cast`, `_cocoon_hold`, `_regrow` | - | Player animations. Only `cocoon_hold` loops. Grow needs a size change in code. |
 
 ## Previews
 
