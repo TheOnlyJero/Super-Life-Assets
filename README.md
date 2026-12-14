@@ -379,6 +379,17 @@ All 162x5 (main bar size). `superpower_bar_<name>` is the empty frame, `superpow
 - `rings`: ten links. Fill one whole link at a time: width for n links is `round(n * 16.1) + 1` px (0 px for none).
 - Preview: `previews/hud_bars.gif`
 
+- `water`: animated waves. Drains while dry, refills in water or rain (drying out weakens water_mastery).
+- `luck`: Jackpot charge (from crits and dodged hits). Draw `superpower_bar_luck_reels` (19x5, animated) centred over the bar; swap to `superpower_bar_luck_jackpot` when full.
+- Preview: `previews/hud_water_luck.gif`
+
+### Extra HUD
+
+- `shapeshifting_disguise_frame` (12x12): left of the main bar while disguised, 8x8 face drawn inside, name beside it.
+- marksmanship: selected arrow, using `textures/item/marksmanship_arrow_<type>_item.png`, left of the main bar.
+- `ability_bar_right_two_dots` / `_two_dots_full_magenta` (43x5): kinetic_charging traps in the B slot, one segment (21 px) per trap available.
+- Preview: `previews/hud_readouts.png`
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.
