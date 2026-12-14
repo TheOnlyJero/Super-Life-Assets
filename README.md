@@ -338,6 +338,9 @@ See Sound credits at the end.
 - `textures/particle/light_manipulation_flash_burst_0..3.png`: V, Flash burst at the caster (about 1 block, play in order).
 - `textures/misc/light_manipulation_flash_overlay_0..11.png`: 256x144 blinding screen for players caught in the Flash. Loop the frames, stretch to the screen; fade in fast, hold about 0.7 s, fade out about 1.5 s.
 - Preview: `previews/light_manipulation_flash.gif`
+- `textures/entity/light_manipulation_living_light_0..3.png`: 64x64 glow overlay for the ultimate, drawn full-bright over any skin (loop the frames).
+- Ultimate (code): soft white-cyan halo, about 4 daggers (single dagger texture) circling the player and firing in fans; allies healing use the cleanse particle.
+- Preview: `previews/light_manipulation_ultimate.gif`
 
 ## Sound credits
 
