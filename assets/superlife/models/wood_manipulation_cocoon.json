@@ -1,0 +1,26 @@
+{
+ "note": "lengths in model pixels (16 = 1 block), centred on the caster. Two sets of branches twist opposite ways and weave a dome.",
+ "radius": 40,
+ "height": 46,
+ "branches_each_way": 6,
+ "twist_degrees": 100,
+ "pieces_per_branch": 6,
+ "thick": [
+  5.0,
+  2.8
+ ],
+ "base_ring": {
+  "pieces": 18,
+  "height": 3,
+  "thick": 4.2
+ },
+ "leaf_cubes": {
+  "count": 16,
+  "size": 7,
+  "texture": "minecraft:block/oak_leaves"
+ },
+ "spores": 44,
+ "grow_seconds": 1.1,
+ "open_seconds": 0.7,
+ "spore_size": 4.6
+}

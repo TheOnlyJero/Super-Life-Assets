@@ -241,6 +241,10 @@ Not tested in game.
 | `textures/particle/wood_manipulation_root_chip_0.png` to `_3.png` | 8x8 | Splinters when roots burst out. |
 | `models/wood_manipulation_root_cage.json` | - | Root cage shape and timing. |
 | `particles/wood_manipulation_leaf.json`, `_root_chip.json` | - | Particle definitions. |
+| `models/wood_manipulation_cocoon.json` | - | Guardian cocoon dome shape and timing. Uses the root bark texture and vanilla oak leaves. |
+| `textures/particle/wood_manipulation_spore_0.png` to `_2.png` | 8x8 | Tiny golden spores inside the cocoon. |
+| `particles/wood_manipulation_spore.json` | - | Spore particle definition. |
+| (vanilla `oak_sapling`) | - | Regrow uses the vanilla oak sapling, so there is no custom texture. |
 
 ## Previews
 
