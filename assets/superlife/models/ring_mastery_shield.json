@@ -1,0 +1,14 @@
+{
+ "ring": "models/ring_mastery_ring.json",
+ "note": "Lengths in model pixels (16 = 1 block). Rings are always the same size. Sparks: reuse the Dr. Strange spark particle.",
+ "rings": 10,
+ "orbit_radius": 15,
+ "orbit_height": 17,
+ "wave_height": 4.5,
+ "orbit_radians_per_second": 4.2,
+ "spacing_degrees": 36,
+ "ring_spin_radians_per_second": 3,
+ "facing": "flat side outward",
+ "form_seconds": 0.4,
+ "note_hold": "While right click is held the rings leave both arms and circle the player."
+}

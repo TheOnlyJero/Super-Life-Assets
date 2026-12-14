@@ -1,0 +1,14 @@
+{
+ "ring": "models/ring_mastery_ring.json",
+ "note": "Lengths in model pixels (16 = 1 block). Rings are always the same size. Sparks: reuse the Dr. Strange spark particle.",
+ "spin_radians_per_second": 14,
+ "tilt": "ring axis (0.25 to the throwing side, 1, 0.3)",
+ "barrage": {
+  "rings": 10,
+  "delay_between_seconds": 0.07,
+  "out_and_back_seconds": 1.15,
+  "alternate_arms": true,
+  "path": "fist to target and back, fanned sideways and up and down in 5 lanes"
+ },
+ "trail": "short fading orange streak"
+}

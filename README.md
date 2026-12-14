@@ -258,3 +258,6 @@ Not tested in game.
 | `textures/entity/ring_mastery_ring.png` | 32x8 | Square ring: dark bronze with a glowing orange band. |
 | `textures/item/ring_mastery_rings_0.png` to `_10.png` | 16x16 | Inventory icon by ring count. 0 is the faded empty slot; 6 to 10 are the packed column. |
 | `models/ring_mastery_ring.json` | - | Ring shape and spacing on the arms (5 per arm, or 10 on one). |
+| `models/ring_mastery_flying_ring.json` | - | Thrown ring and ten ring barrage. |
+| `models/ring_mastery_shield.json` | - | The ten rings circling the player. |
+| `models/ring_mastery_whip.json` | - | Rings linked into a whip. |

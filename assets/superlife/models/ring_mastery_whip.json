@@ -1,0 +1,10 @@
+{
+ "ring": "models/ring_mastery_ring.json",
+ "note": "Lengths in model pixels (16 = 1 block). Rings are always the same size. Sparks: reuse the Dr. Strange spark particle.",
+ "links": 10,
+ "link_spacing": 4.7,
+ "first_link_from_hand": 1,
+ "alternate": "one link flat, the next upright, so they read as a chain",
+ "sweep": "starts behind the player and swings more than a full turn in about 1.3 seconds; each part further out lags behind",
+ "trail": "fading orange arc behind the tip"
+}
