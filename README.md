@@ -335,6 +335,9 @@ See Sound credits at the end.
 - `textures/particle/light_manipulation_{trail,impact,cleanse}_0..3.png`: play frames in order. Size in world: trail about 0.3 blocks, impact about 0.7 blocks, cleanse about 0.2 blocks.
 - `textures/particle/light_manipulation_mark_0..3.png`: glow mark above a hit target (about 0.5 blocks, loops), plus the vanilla Glowing outline.
 - Preview: `previews/light_manipulation_particles.gif`
+- `textures/particle/light_manipulation_flash_burst_0..3.png`: V, Flash burst at the caster (about 1 block, play in order).
+- `textures/misc/light_manipulation_flash_overlay_0..11.png`: 256x144 blinding screen for players caught in the Flash. Loop the frames, stretch to the screen; fade in fast, hold about 0.7 s, fade out about 1.5 s.
+- Preview: `previews/light_manipulation_flash.gif`
 
 ## Sound credits
 
