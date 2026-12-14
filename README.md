@@ -346,6 +346,14 @@ See Sound credits at the end.
 - Preview: `previews/light_manipulation_animations.mp4`
 - Sounds (vanilla, no files; code, add subtitles): throw and fan `item.trident.throw` (higher pitch), hit `block.amethyst_cluster.break`, cleanse `block.beacon.power_select`, Flash `entity.firework_rocket.large_blast`, Living Light `block.beacon.activate` / `block.beacon.deactivate`.
 
+## kinetic_charging
+
+- `textures/item/kinetic_charging_deck_0..4.png`: card deck icon by fill level (empty, last card, a few, half, full).
+- `textures/item/kinetic_charging_card_0..3.png`: charged card, animate in order.
+- `textures/item/kinetic_charging_staff.png` (16x16 icon) and `kinetic_charging_staff_in_hand.png` (32x32), laid out like the vanilla spear; `items/` and `models/item/` JSON reuse `spear_in_hand`.
+- Deck and staff are bound items that cannot be lost (code).
+- Previews: `previews/kinetic_charging_cards.png`, `previews/kinetic_charging_staff.png`
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.

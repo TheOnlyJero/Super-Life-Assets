@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "superlife:item/kinetic_charging_staff"
+  }
+}
