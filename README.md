@@ -204,6 +204,18 @@ Sounds (mono; add each custom one to `sounds.json` with a subtitle):
 | `particles/luck_manipulation_clover.json`, `_die.json`, `_coin.json` | - | Particle definitions (the code registers the types). |
 | `textures/gui/sprites/luck_manipulation_jackpot.png` + `.mcmeta` | 320x180, 32 frames | Animated Jackpot screen overlay. Draw it over the whole screen, under the HUD. |
 
+Player animations (not tested in game):
+
+| Animation id | Length | Play when |
+|---|---|---|
+| `luck_manipulation_jinx` | 1.15 s | Jinx. Apply the effect at 0.48 s. |
+| `luck_manipulation_lucky_leap` | 1.35 s | Lucky leap. Lift off at about 0.2 s, land at 0.95 s. |
+| `luck_manipulation_head_bounce` | 0.75 s | Landing on a mob's head during a leap. |
+| `luck_manipulation_trick_shot` | 1.15 s | Chain reaction. Fire at 0.62 s. |
+| `luck_manipulation_jackpot` | 2.0 s | Jackpot activates, at about 1.2 s. |
+
+Dodges reuse the `web_dodge_*` animations.
+
 ## Previews
 
 `previews/` holds pictures and GIFs of the assets for the Notion gallery. They are rough renders, not in-game footage, and are not part of the mod.
