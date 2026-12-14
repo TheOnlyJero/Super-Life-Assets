@@ -364,8 +364,10 @@ See Sound credits at the end.
 ## shapeshifting
 
 - `textures/entity/shapeshifting_scales.png`: blue scale side of every skin plate (wide-arm layout).
-- `models/shapeshifting_scale_flip.json`: how the plates flip, ripple, rename and change into mob shapes.
-- Preview: `previews/shapeshifting_transform.mp4`
+- `models/shapeshifting_scale_flip.json`: how the plates flip, ripple, rename, change into mob shapes and carry held items.
+- `player_animations/shapeshifting_{copy,decoy,perfect_copy}.json`, `models/shapeshifting_first_person.json`.
+- `textures/particle/shapeshifting_decoy_puff_0..3.png`: puff when the decoy runs off.
+- Previews: `previews/shapeshifting_transform.mp4`, `shapeshifting_animations.mp4`, `shapeshifting_mob_morph.mp4`, `shapeshifting_heroes.mp4`, `shapeshifting_held_items.mp4`
 
 ## Sound credits
 

@@ -28,5 +28,19 @@
   "player": "take the copied player's name",
   "mob": "no name tag"
  },
- "mobs": "For any mob, the blue scale plates move from the player shape to the mob shape (and back again when changing back): match plates to the mob model's faces, slide each one into place, then flip to the mob texture."
+ "mobs": "For any mob, the blue scale plates move from the player shape to the mob shape (and back again when changing back): match plates to the mob model's faces, slide each one into place, then flip to the mob texture.",
+ "held_items": "Held items use the same 2x2 plates: flip to blue scales, move into the new item's shape, then flip into its texture. An item that disappears flips away.",
+ "during_animations": {
+  "flip_duration_seconds": 0.3,
+  "ripple_spread": "distance / 24 * 0.45",
+  "shapeshifting_copy": {
+   "to_blue_at": 0.65,
+   "to_new_skin_at": 1.5
+  },
+  "shapeshifting_perfect_copy": {
+   "to_blue_at": 0.55,
+   "to_new_skin_at": 1.45
+  }
+ },
+ "perfect_copy": "Gives the copied player's power (body and basic traits) for 30 seconds, not their abilities. No special animations for the copied form."
 }
