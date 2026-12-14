@@ -344,6 +344,7 @@ See Sound credits at the end.
 - `player_animations/light_manipulation_{throw,purify,purify_self,flash,living_light_start,living_light_float,living_light_volley}.json`: third-person animations. The dagger leaves the hand about 0.3 s into the throw.
 - `models/light_manipulation_first_person.json`: first-person arm spec for the code (not converted for any library).
 - Preview: `previews/light_manipulation_animations.mp4`
+- Sounds (vanilla, no files; code, add subtitles): throw and fan `item.trident.throw` (higher pitch), hit `block.amethyst_cluster.break`, cleanse `block.beacon.power_select`, Flash `entity.firework_rocket.large_blast`, Living Light `block.beacon.activate` / `block.beacon.deactivate`.
 
 ## Sound credits
 
