@@ -275,3 +275,14 @@ Not tested in game.
 | `textures/entity/lycanthropy_pants_rips.png` | 16x16. Tears for the player's own pants. |
 
 The variant is set by the biome of the first transformation and stays. Previews: `previews/lycanthropy_werewolf.png`, `previews/lycanthropy_variants.png`. Not tested in game.
+
+### Transformation
+
+| File | Use |
+| --- | --- |
+| `player_animations/lycanthropy_transform_start.json` | 1.55 s, the pain phase on the normal player model. |
+| `models/lycanthropy_transform.json` | The morph after that: per-part timing, pose, effects and sound cues. Spec for the code. |
+| `sounds/lycanthropy_growl.ogg` | 1.75 s, mono. Used twice at different pitches. |
+| `sounds/lycanthropy_howl.ogg` | 4 s, mono. End of the transformation, and the howl ability. |
+
+Preview: `previews/lycanthropy_transform.mp4` (a mock-up, not in-game footage). No glowing eyes or howl rings.
