@@ -400,6 +400,16 @@ Boss bar and stage indicator (`textures/gui/sprites/`). Heroes inside the Darkne
 - `the_void_eye_closed`, `_eye_open`, `_eye_final` (9x7): four in a row under the bar, 10 px apart. One opens per stage; all red in stage IV.
 - Preview: `previews/the_void_boss_bar.gif`
 
+### Void Energy bar
+
+Sits where the XP bar normally is (182x5, same as vanilla).
+
+- `the_void_energy_bar_background`, `_progress`, `_full`, `_low` (182x5; all but the background are animated). Clip `_progress` to the energy left. Use `_full` at 100% and `_low`, clipped the same way, when running out.
+- `the_void_energy_bar_tip` (1x3): bright edge at the end of the fill, at y+1.
+- Every one except the background has a `_final` version (dark red) for stage IV.
+- Number: vanilla XP level digits with a black outline, colored `#C48CFF` (`#EE5C7E` in stage IV).
+- Preview: `previews/the_void_energy_bar.gif`
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.
