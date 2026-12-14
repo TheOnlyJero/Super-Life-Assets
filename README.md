@@ -314,3 +314,13 @@ Preview: `previews/lycanthropy_first_person.mp4` (a mock-up with an empty offhan
 | `models/lycanthropy_blood_moon.json` | Sky colours, light tint and transition. |
 
 Previews: `previews/lycanthropy_blood_scent.mp4`, `previews/lycanthropy_blood_moon.mp4` (mock-ups, not in-game footage).
+
+### Pounce, blood moon and blood scent sounds
+
+| File | Use |
+| --- | --- |
+| `sounds/lycanthropy_pounce.ogg` | 0.75 s, mono. At the leap. |
+| `sounds/lycanthropy_blood_moon.ogg` | 31 s, mono, seamless loop while the blood moon is up. |
+| vanilla `entity.warden.heartbeat` | Blood scent. Only the werewolf hears it. |
+
+Source files (Freesound): "lake monster 27" by debsound (#332487) and "ominous background loop 93.2bpm" by notsoreal (#845552). Licences not checked yet.
