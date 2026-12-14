@@ -392,11 +392,12 @@ All 162x5 (main bar size). `superpower_bar_<name>` is the empty frame, `superpow
 
 ## the_void
 
-Boss bar (`textures/gui/sprites/`), vanilla boss bar size. Heroes inside the Darkness see the same bar.
+Boss bar and stage indicator (`textures/gui/sprites/`). Heroes inside the Darkness see the same bar.
 
-- `the_void_boss_bar_background` and `the_void_boss_bar_progress` (182x5, progress is animated; clip it to the health left).
-- `the_void_boss_bar_tendrils_1..4` (214x17, animated): one per stage, drawn over the bar at x-16, y-6.
-- `the_void_boss_bar_cracks` (182x5, animated): drawn on top in stage IV.
+- `the_void_boss_bar_background`, `_progress` and `_progress_final` (130x5; progress is animated, clip it to the health left; `_final` is used in stage IV).
+- `the_void_boss_bar_tendrils_1..4` (162x17, animated): one per stage, drawn over the bar at x-16, y-6.
+- `the_void_boss_bar_cracks` (130x5, animated): on top in stage IV.
+- `the_void_eye_closed`, `_eye_open`, `_eye_final` (9x7): four in a row under the bar, 10 px apart. One opens per stage; all red in stage IV.
 - Preview: `previews/the_void_boss_bar.gif`
 
 ## Sound credits
