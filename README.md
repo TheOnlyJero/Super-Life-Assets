@@ -192,6 +192,13 @@ Sounds (mono; add each custom one to `sounds.json` with a subtitle):
 | `water_mastery_tidal_wave.ogg` | Tidal wave cast starts (2.8 s, the crash lands about 0.75 s in). |
 | `water_mastery_flood_slam.ogg` | The trident hits the ground, 0.64 s into the flood slam (3.7 s). |
 
+## luck_manipulation
+
+| File | Size | Notes |
+| --- | --- | --- |
+| `textures/mob_effect/jinxed.png` | 18x18 | Icon for the custom Jinxed effect. |
+| `textures/particle/luck_manipulation_jinx_mark.png` | 18x18 | Same black cat, floats over jinxed targets (needs code). |
+
 ## Previews
 
 `previews/` holds pictures and GIFs of the assets for the Notion gallery. They are rough renders, not in-game footage, and are not part of the mod.
