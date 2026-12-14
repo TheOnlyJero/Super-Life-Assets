@@ -390,6 +390,15 @@ All 162x5 (main bar size). `superpower_bar_<name>` is the empty frame, `superpow
 - `ability_bar_right_two_dots` / `_two_dots_full_magenta` (43x5): kinetic_charging traps in the B slot, one segment (21 px) per trap available.
 - Preview: `previews/hud_readouts.png`
 
+## the_void
+
+Boss bar (`textures/gui/sprites/`), vanilla boss bar size. Heroes inside the Darkness see the same bar.
+
+- `the_void_boss_bar_background` and `the_void_boss_bar_progress` (182x5, progress is animated; clip it to the health left).
+- `the_void_boss_bar_tendrils_1..4` (214x17, animated): one per stage, drawn over the bar at x-16, y-6.
+- `the_void_boss_bar_cracks` (182x5, animated): drawn on top in stage IV.
+- Preview: `previews/the_void_boss_bar.gif`
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.
