@@ -303,3 +303,14 @@ Preview: `previews/lycanthropy_animations.mp4` (a mock-up, not in-game footage).
 `models/lycanthropy_first_person.json` holds the arm positions and timings: idle, walk, run, claw_right, claw_left, claw_slam, transform and change_back. It uses the werewolf model and textures, so each variant has matching arms. No screen flash or edge darkening.
 
 Preview: `previews/lycanthropy_first_person.mp4` (a mock-up with an empty offhand, not in-game footage).
+
+### Blood scent and blood moon
+
+| File | Use |
+| --- | --- |
+| `textures/particle/blood_scent_*.png` | 8x8. Foot-sized print, two splats, four droplet frames. |
+| `models/lycanthropy_blood_scent.json` | Sizes and timing. Only the werewolf sees the trail. |
+| `textures/environment/lycanthropy_blood_moon/<phase>.png` | 32x32. All eight vanilla moon phases recoloured red (derived from Mojang's textures). |
+| `models/lycanthropy_blood_moon.json` | Sky colours, light tint and transition. |
+
+Previews: `previews/lycanthropy_blood_scent.mp4`, `previews/lycanthropy_blood_moon.mp4` (mock-ups, not in-game footage).

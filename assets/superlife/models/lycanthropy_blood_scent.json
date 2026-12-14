@@ -1,0 +1,8 @@
+{
+ "note": "Blood scent trail. Spec for the code. Not tested in game.",
+ "visibility": "Only the werewolf sees it.",
+ "print": "textures/particle/blood_scent_print.png: 8x8 shown as 4x4 model pixels (a quarter of a block), one player foot. Flat on the ground, turned to the walking direction, mirrored for the left foot. Feet are 2 model pixels each side of the path, about 0.6 blocks apart.",
+ "age": "Older prints fade, from full opacity down to about 0.7.",
+ "splat": "blood_scent_splat_0/1.png beside an occasional print.",
+ "drops": "blood_scent_drop_0..3.png play in order over 1.2 s while rising about half a block above a print; repeat every 2 s as a wave leading away from the werewolf."
+}

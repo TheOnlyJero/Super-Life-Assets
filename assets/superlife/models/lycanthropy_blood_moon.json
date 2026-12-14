@@ -1,0 +1,36 @@
+{
+ "note": "Blood moon. Spec for the code. Not tested in game.",
+ "moon": "Swap the vanilla moon texture for textures/environment/lycanthropy_blood_moon/<phase>.png, keeping the current phase. Same size, layout and additive blending as vanilla (black is invisible).",
+ "transition_seconds": 2.6,
+ "easing": "smoothstep",
+ "sky_colors_rgb": {
+  "horizon": [
+   92,
+   14,
+   16
+  ],
+  "zenith": [
+   22,
+   2,
+   6
+  ],
+  "fog": [
+   92,
+   14,
+   16
+  ]
+ },
+ "light_multiplier": {
+  "terrain": [
+   0.55,
+   0.3,
+   0.3
+  ],
+  "entities": [
+   1.06,
+   0.82,
+   0.82
+  ],
+  "note": "Terrain replaces the preview's normal night value of [0.44,0.52,0.62]."
+ }
+}
