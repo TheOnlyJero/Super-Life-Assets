@@ -1,0 +1,194 @@
+{
+ "note": "Bones for models/lycanthropy_werewolf.json and the animations in animations/werewolf/. Same space as the model: model pixels, y up, face +z, player's right is -x. Rotation [x,y,z] in degrees about the bone pivot, applied x then y then z, relative to the parent; negative x swings the end of a limb forward. Position is an offset in pixels in the parent's space. Not converted for any animation library. Not tested in game.",
+ "bones": [
+  {
+   "name": "root",
+   "parent": null,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "parts": []
+  },
+  {
+   "name": "body",
+   "parent": "root",
+   "pivot": [
+    0.0,
+    20.0,
+    0.0
+   ],
+   "parts": [
+    "waist",
+    "pelvis_pants"
+   ]
+  },
+  {
+   "name": "chest",
+   "parent": "body",
+   "pivot": [
+    0.0,
+    23.0,
+    0.0
+   ],
+   "parts": [
+    "chest"
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "chest",
+   "pivot": [
+    0.0,
+    31.0,
+    1.5
+   ],
+   "parts": [
+    "head",
+    "muzzle",
+    "ear_right",
+    "whiskers_right",
+    "ear_left",
+    "whiskers_left"
+   ]
+  },
+  {
+   "name": "right_arm",
+   "parent": "chest",
+   "pivot": [
+    -8.1,
+    31.5,
+    2.0
+   ],
+   "parts": [
+    "right_arm",
+    "right_shoulder"
+   ]
+  },
+  {
+   "name": "left_arm",
+   "parent": "chest",
+   "pivot": [
+    8.1,
+    31.5,
+    2.0
+   ],
+   "parts": [
+    "left_arm",
+    "left_shoulder"
+   ]
+  },
+  {
+   "name": "right_hand",
+   "parent": "right_arm",
+   "pivot": [
+    -8.1,
+    18.5,
+    1.0
+   ],
+   "parts": [
+    "right_hand"
+   ]
+  },
+  {
+   "name": "left_hand",
+   "parent": "left_arm",
+   "pivot": [
+    8.1,
+    18.5,
+    1.0
+   ],
+   "parts": [
+    "left_hand"
+   ]
+  },
+  {
+   "name": "tail",
+   "parent": "body",
+   "pivot": [
+    0.0,
+    20.5,
+    -4.0
+   ],
+   "parts": [
+    "tail",
+    "tail_end"
+   ]
+  },
+  {
+   "name": "right_leg",
+   "parent": "root",
+   "pivot": [
+    -3.8,
+    19.0,
+    -1.5
+   ],
+   "parts": [
+    "right_thigh",
+    "right_thigh_pants"
+   ]
+  },
+  {
+   "name": "right_shin",
+   "parent": "right_leg",
+   "pivot": [
+    -3.8,
+    11.57,
+    5.19
+   ],
+   "parts": [
+    "right_shin"
+   ]
+  },
+  {
+   "name": "right_foot",
+   "parent": "right_shin",
+   "pivot": [
+    -3.8,
+    3.0,
+    0.2
+   ],
+   "parts": [
+    "right_foot"
+   ]
+  },
+  {
+   "name": "left_leg",
+   "parent": "root",
+   "pivot": [
+    3.8,
+    19.0,
+    -1.5
+   ],
+   "parts": [
+    "left_thigh",
+    "left_thigh_pants"
+   ]
+  },
+  {
+   "name": "left_shin",
+   "parent": "left_leg",
+   "pivot": [
+    3.8,
+    11.57,
+    5.19
+   ],
+   "parts": [
+    "left_shin"
+   ]
+  },
+  {
+   "name": "left_foot",
+   "parent": "left_shin",
+   "pivot": [
+    3.8,
+    3.0,
+    0.2
+   ],
+   "parts": [
+    "left_foot"
+   ]
+  }
+ ]
+}

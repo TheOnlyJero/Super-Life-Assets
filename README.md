@@ -286,3 +286,14 @@ The variant is set by the biome of the first transformation and stays. Previews:
 | `sounds/lycanthropy_howl.ogg` | 4 s, mono. End of the transformation, and the howl ability. |
 
 Preview: `previews/lycanthropy_transform.mp4` (a mock-up, not in-game footage). No glowing eyes or howl rings.
+
+### Werewolf animations
+
+| File | Use |
+| --- | --- |
+| `models/lycanthropy_skeleton.json` | Bones, pivots, which model parts each bone moves, and the rotation convention. |
+| `animations/werewolf/lycanthropy_<name>.json` | idle, walk, run, claw_right, claw_left, claw_slam, pounce_crouch, pounce_air, pounce_land, howl. Keys every 0.05 s, with sound cues. |
+| `models/lycanthropy_change_back.json` | Change back to human (the morph in reverse). |
+| `sounds/lycanthropy_slash.ogg` | 0.4 s, mono. Claw attacks. |
+
+Preview: `previews/lycanthropy_animations.mp4` (a mock-up, not in-game footage). The claw sweep reuses the vanilla sweep attack particle.
