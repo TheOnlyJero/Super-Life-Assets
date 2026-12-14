@@ -1,0 +1,584 @@
+{
+ "note": "arrow heads in model pixels, +z is forward, the shaft ends at z=0, y is up. Standard box UV (as in Blockbench), tip = south face. Draw on the end of a 1 px black shaft with cutout transparency.",
+ "textures": {
+  "net": {
+   "file": "superlife:textures/entity/marksmanship_arrow_net.png",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "bola": {
+   "file": "superlife:textures/entity/marksmanship_arrow_bola.png",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "cable": {
+   "file": "superlife:textures/entity/marksmanship_arrow_cable.png",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "acid": {
+   "file": "superlife:textures/entity/marksmanship_arrow_acid.png",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "putty": {
+   "file": "superlife:textures/entity/marksmanship_arrow_putty.png",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "smoke": {
+   "file": "superlife:textures/entity/marksmanship_arrow_smoke.png",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "sonic": {
+   "file": "superlife:textures/entity/marksmanship_arrow_sonic.png",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "explosive": {
+   "file": "superlife:textures/entity/marksmanship_arrow_explosive.png",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "rocket": {
+   "file": "superlife:textures/entity/marksmanship_arrow_rocket.png",
+   "size": [
+    32,
+    32
+   ]
+  }
+ },
+ "heads": {
+  "net": [
+   {
+    "from": [
+     -1.0,
+     -1.0,
+     0
+    ],
+    "size": [
+     2,
+     2,
+     2
+    ],
+    "uv": [
+     0,
+     0
+    ]
+   },
+   {
+    "from": [
+     -2.0,
+     -2.0,
+     2
+    ],
+    "size": [
+     4,
+     4,
+     6
+    ],
+    "uv": [
+     8,
+     0
+    ]
+   }
+  ],
+  "bola": [
+   {
+    "from": [
+     -1.0,
+     -1.0,
+     0
+    ],
+    "size": [
+     2,
+     2,
+     2
+    ],
+    "uv": [
+     0,
+     0
+    ]
+   },
+   {
+    "from": [
+     -1.5,
+     -1.5,
+     2
+    ],
+    "size": [
+     3,
+     3,
+     3
+    ],
+    "uv": [
+     8,
+     0
+    ]
+   },
+   {
+    "from": [
+     -1.5,
+     -1.5,
+     6
+    ],
+    "size": [
+     3,
+     3,
+     3
+    ],
+    "uv": [
+     8,
+     0
+    ]
+   },
+   {
+    "from": [
+     -1.5,
+     -1.5,
+     10
+    ],
+    "size": [
+     3,
+     3,
+     3
+    ],
+    "uv": [
+     8,
+     0
+    ]
+   },
+   {
+    "from": [
+     -0.5,
+     -0.5,
+     2
+    ],
+    "size": [
+     1,
+     1,
+     9
+    ],
+    "uv": [
+     0,
+     6
+    ]
+   },
+   {
+    "from": [
+     -0.5,
+     1.5,
+     1
+    ],
+    "size": [
+     1,
+     1,
+     11
+    ],
+    "uv": [
+     0,
+     16
+    ]
+   }
+  ],
+  "cable": [
+   {
+    "from": [
+     -1.0,
+     -1.0,
+     0
+    ],
+    "size": [
+     2,
+     2,
+     2
+    ],
+    "uv": [
+     0,
+     0
+    ]
+   },
+   {
+    "from": [
+     -1.5,
+     -1.5,
+     2
+    ],
+    "size": [
+     3,
+     3,
+     6
+    ],
+    "uv": [
+     8,
+     0
+    ]
+   },
+   {
+    "from": [
+     -1.0,
+     -1.0,
+     8
+    ],
+    "size": [
+     2,
+     2,
+     3
+    ],
+    "uv": [
+     0,
+     9
+    ]
+   },
+   {
+    "from": [
+     0.0,
+     1.0,
+     0
+    ],
+    "size": [
+     0,
+     3,
+     3
+    ],
+    "uv": [
+     10,
+     9
+    ]
+   }
+  ],
+  "acid": [
+   {
+    "from": [
+     -1.0,
+     -1.0,
+     0
+    ],
+    "size": [
+     2,
+     2,
+     2
+    ],
+    "uv": [
+     0,
+     0
+    ]
+   },
+   {
+    "from": [
+     -1.0,
+     -1.0,
+     2
+    ],
+    "size": [
+     2,
+     2,
+     4
+    ],
+    "uv": [
+     8,
+     0
+    ]
+   },
+   {
+    "from": [
+     -2.0,
+     -2.0,
+     6
+    ],
+    "size": [
+     4,
+     4,
+     3
+    ],
+    "uv": [
+     0,
+     6
+    ]
+   },
+   {
+    "from": [
+     -1.0,
+     -1.0,
+     9
+    ],
+    "size": [
+     2,
+     2,
+     1
+    ],
+    "uv": [
+     14,
+     6
+    ]
+   }
+  ],
+  "putty": [
+   {
+    "from": [
+     -1.0,
+     -1.0,
+     0
+    ],
+    "size": [
+     2,
+     2,
+     3
+    ],
+    "uv": [
+     0,
+     0
+    ]
+   },
+   {
+    "from": [
+     -2.0,
+     -2.0,
+     3
+    ],
+    "size": [
+     4,
+     4,
+     5
+    ],
+    "uv": [
+     10,
+     0
+    ]
+   },
+   {
+    "from": [
+     -1.0,
+     -1.0,
+     8
+    ],
+    "size": [
+     2,
+     2,
+     1
+    ],
+    "uv": [
+     0,
+     9
+    ]
+   }
+  ],
+  "smoke": [
+   {
+    "from": [
+     -1.0,
+     -1.0,
+     0
+    ],
+    "size": [
+     2,
+     2,
+     2
+    ],
+    "uv": [
+     0,
+     0
+    ]
+   },
+   {
+    "from": [
+     -2.0,
+     -2.0,
+     2
+    ],
+    "size": [
+     4,
+     4,
+     7
+    ],
+    "uv": [
+     8,
+     0
+    ]
+   }
+  ],
+  "sonic": [
+   {
+    "from": [
+     -1.0,
+     -1.0,
+     0
+    ],
+    "size": [
+     2,
+     2,
+     2
+    ],
+    "uv": [
+     0,
+     0
+    ]
+   },
+   {
+    "from": [
+     -2.0,
+     -2.0,
+     2
+    ],
+    "size": [
+     4,
+     4,
+     7
+    ],
+    "uv": [
+     8,
+     0
+    ]
+   }
+  ],
+  "explosive": [
+   {
+    "from": [
+     -1.0,
+     -1.0,
+     0
+    ],
+    "size": [
+     2,
+     2,
+     2
+    ],
+    "uv": [
+     0,
+     0
+    ]
+   },
+   {
+    "from": [
+     -1.5,
+     -1.5,
+     2
+    ],
+    "size": [
+     3,
+     3,
+     3
+    ],
+    "uv": [
+     8,
+     0
+    ]
+   },
+   {
+    "from": [
+     -2.0,
+     -2.0,
+     5
+    ],
+    "size": [
+     4,
+     4,
+     3
+    ],
+    "uv": [
+     0,
+     6
+    ]
+   }
+  ],
+  "rocket": [
+   {
+    "from": [
+     -1.5,
+     -1.5,
+     0
+    ],
+    "size": [
+     3,
+     3,
+     6
+    ],
+    "uv": [
+     0,
+     0
+    ]
+   },
+   {
+    "from": [
+     -1.0,
+     -1.0,
+     6
+    ],
+    "size": [
+     2,
+     2,
+     2
+    ],
+    "uv": [
+     18,
+     0
+    ]
+   },
+   {
+    "from": [
+     -0.5,
+     -0.5,
+     8
+    ],
+    "size": [
+     1,
+     1,
+     2
+    ],
+    "uv": [
+     26,
+     0
+    ]
+   },
+   {
+    "from": [
+     0.0,
+     -3.5,
+     -1
+    ],
+    "size": [
+     0,
+     7,
+     4
+    ],
+    "uv": [
+     0,
+     9
+    ]
+   },
+   {
+    "from": [
+     -3.5,
+     0.0,
+     -1
+    ],
+    "size": [
+     7,
+     0,
+     4
+    ],
+    "uv": [
+     8,
+     9
+    ]
+   }
+  ]
+ }
+}
