@@ -332,6 +332,9 @@ See Sound credits at the end.
 - Glow (code): render the daggers full-bright in first and third person, and have the player and daggers cast dynamic light.
 - The texture is upright, so the held item needs its own display rotation.
 - Preview: `previews/light_manipulation_daggers.png`
+- `textures/particle/light_manipulation_{trail,impact,cleanse}_0..3.png`: play frames in order. Size in world: trail about 0.3 blocks, impact about 0.7 blocks, cleanse about 0.2 blocks.
+- `textures/particle/light_manipulation_mark_0..3.png`: glow mark above a hit target (about 0.5 blocks, loops), plus the vanilla Glowing outline.
+- Preview: `previews/light_manipulation_particles.gif`
 
 ## Sound credits
 
