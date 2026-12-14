@@ -263,3 +263,4 @@ Not tested in game.
 | `models/ring_mastery_whip.json` | - | Rings linked into a whip. |
 | `textures/particle/ring_mastery_impact_0.png` to `_5.png` | 32x32 | Ring hit burst, about 0.06 s per frame, full bright, roughly 26 model pixels wide. |
 | `particles/ring_mastery_impact.json` | - | Impact particle definition. |
+| `player_animations/ring_mastery_*.json` | - | Idle, punch combo, throw, catch, shield, dash strike, ground slam, meteor kick, barrage, whip sweep, step jump and arena cast. Only `idle` and `shield` loop. Dashes and jumps need movement in code. |
