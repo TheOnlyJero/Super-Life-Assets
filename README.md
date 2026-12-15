@@ -556,6 +556,11 @@ The preview (`previews/the_void_final_form.gif`) is a mock-up with no ground or 
 
 Previews: `previews/the_void_darkness_spread.gif` (close up) and `the_void_darkness_world.gif` (300x300, made-up map). Both are mock-ups, not tested in game.
 
+## The Void: corrupted sky
+
+Preview: `previews/the_void_sky.mp4` (sped up mock-up). Rules: `models/the_void_sky.json`.
+The sky turns violet, the sun becomes an eclipse and vanishes (moon and stars too), and ink with writhing tendrils boils up from The Void's direction as one connected mass.
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.

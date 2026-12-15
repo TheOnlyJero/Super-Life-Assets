@@ -1,0 +1,28 @@
+{
+  "name": "the_void_corrupted_sky",
+  "preview": "previews/the_void_sky.mp4",
+  "note": "Rules for code later. The preview is a sped-up mock-up, not tested in game.",
+  "sequence": [
+    "sky shifts from day blue to violet, light dims smoothly",
+    "sun turns into a black eclipse with a pale ring, then is swallowed completely",
+    "moon and stars disappear too",
+    "ink boils up from the horizon in The Void's direction, tendrils writhing",
+    "sky ends near-black with slowly drifting puffs"
+  ],
+  "ink_rules": [
+    "one single connected mass rooted on the horizon, no detached or floating tendrils or blobs",
+    "hard pixel edges with a thin indigo rim, no blur or antialiasing on tendrils and ink",
+    "only light and darkness fade smoothly",
+    "organic movement, never a fixed shape that just scales up"
+  ],
+  "colors": {
+    "ink_edge": "232457",
+    "ink_dark": "07030c",
+    "ink_deep": "0d0c17",
+    "ink_lumps": [
+      "1c1940",
+      "2b1b4b"
+    ]
+  },
+  "idea_not_decided": "how high the ink climbs could follow how close the Darkness is"
+}
