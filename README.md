@@ -420,8 +420,16 @@ Same place and size as the vanilla hotbar.
 - `the_void_hotbar_cooldown` (16x16) and `_cooldown_edge` (16x1): clip the shade to the time left, from the bottom up, with the edge line on its top row.
 - `the_void_hotbar`, `_selection` and `_cooldown_edge` have a `_final` version for stage IV.
 - Not enough energy: tint the icon `#3D3052`.
-- Ability icons are not made yet.
 - Preview: `previews/the_void_hotbar.gif`
+
+### Ability icons
+
+16x16, drawn over the slot's icon area. 9 of the first 12 are done (left: Gravity, Fear, Absolute Void).
+
+- `the_void_icon_<name>` is the still icon; `_selected` is animated and used while its slot is selected.
+- `_final` and `_final_selected` are the dark red stage IV versions.
+- Names: `void_burst`, `shadow_movement`, `void_sight`, `void_beam`, `void_shield`, `absolute_distance`, `void_tendrils`, `rift_slash`, `shadow_clones`.
+- Preview: `previews/the_void_icons.gif`
 
 ## Sound credits
 
