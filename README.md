@@ -527,6 +527,10 @@ What a hero sees inside the Darkness. Stretch to the whole screen and draw **und
 
 `textures/mob_effect/corruption.png` (+ `.mcmeta`): 36x36, 16 frames, frametime 3. The stolen-life heart with a dark outline, ink welling up inside it, framed by the same ink as the screen background. Drawn by the game at 18x18.
 
+### Fear effect icon
+
+`textures/mob_effect/fear.png` (+ `.mcmeta`): 36x36, 16 frames, frametime 3. The skeleton face in void purples with a dark outline; it stays still and its colour pulses like a heartbeat, on the ink background. Drawn by the game at 18x18.
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.
