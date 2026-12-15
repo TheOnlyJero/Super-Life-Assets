@@ -1,0 +1,21 @@
+{
+  "name": "the_void_ground_tendrils",
+  "preview": "previews/the_void_ground_tendrils.mp4",
+  "model": "same cubes, UVs and segment chain as the_void_final_form.json, resized (about 0.6x to 1.45x)",
+  "textures": {
+    "stages_1_to_3": "superlife:textures/entity/the_void_ground_tendrils.png",
+    "stage_4": "superlife:textures/entity/the_void_tendrils.png"
+  },
+  "targeting": [
+    "tendrils always point toward the closest player or mob",
+    "if nothing is close, they point in a random direction",
+    "not decided: how far counts as close, and whether The Void himself is ignored"
+  ],
+  "behaviour": [
+    "burst up out of an ink pool, writhe, sink back",
+    "always rooted in their pool, never detached or floating",
+    "never pass through blocks"
+  ],
+  "pool": "pixelated, stepped outline with a one pixel rim (indigo, crimson in stage IV), no smooth curves",
+  "note": "For the code later. The preview is a mock-up, not tested in game, and does not show the targeting."
+}
