@@ -525,11 +525,15 @@ What a hero sees inside the Darkness. Stretch to the whole screen and draw **und
 
 ### Corruption effect icon
 
-`textures/mob_effect/corruption.png` (+ `.mcmeta`): 36x36, 16 frames, frametime 3. The stolen-life heart with a dark outline, ink welling up inside it, framed by the same ink as the screen background. Drawn by the game at 18x18.
+`textures/mob_effect/corruption.png` (+ `.mcmeta`): 36x36, 16 frames, frametime 3. The stolen-life heart with a dark outline, beating, on the ink background that covers all four edges. Drawn by the game at 18x18.
 
 ### Fear effect icon
 
 `textures/mob_effect/fear.png` (+ `.mcmeta`): 36x36, 16 frames, frametime 3. The skeleton face in void purples with a dark outline; it stays still and its colour pulses like a heartbeat, on the ink background. Drawn by the game at 18x18.
+
+### Suppression effect icon
+
+`textures/mob_effect/suppression.png` (+ `.mcmeta`): 36x36, 16 frames, frametime 3. A padlock in void purples: dark indigo outline on the light rim, black shadows, on the ink background. Drawn by the game at 18x18.
 
 ## Sound credits
 
