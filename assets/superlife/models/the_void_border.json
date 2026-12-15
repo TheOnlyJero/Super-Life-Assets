@@ -1,0 +1,14 @@
+{
+  "name": "the_void_darkness_border",
+  "preview": "previews/the_void_border.mp4",
+  "wall": [
+    "a low stepped wall of plain darkness along the edge, rooted in the ground, height writhing over time",
+    "no outline; the ground fades softly into it, like the spreading Darkness"
+  ],
+  "tendrils": [
+    "small back-model tendrils inside the Darkness, behind the wall, never passing through it",
+    "they point toward the closest player or mob, randomly if nothing is close"
+  ],
+  "smoke": "void_smoke particles (void_smoke_final in stage IV) rising from the wall, no outline",
+  "note": "For the code later. The preview is a mock-up, not tested in game; the hero in it is a stand-in."
+}
