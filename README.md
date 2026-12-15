@@ -410,6 +410,19 @@ Sits where the XP bar normally is (182x5, same as vanilla).
 - Number: vanilla XP level digits with a black outline, colored `#C48CFF` (`#EE5C7E` in stage IV).
 - Preview: `previews/the_void_energy_bar.gif`
 
+### Ability hotbar
+
+Same place and size as the vanilla hotbar.
+
+- `the_void_hotbar` (182x22). Slot n (0 to 8) has its 16x16 icon area at x = 3 + 20n, y = 3.
+- `the_void_hotbar_selection` (24x24, animated): draw at x - 1 + 20n, y - 1 from the hotbar's corner.
+- `the_void_hotbar_locked` (16x16): over the icon area of a locked slot.
+- `the_void_hotbar_cooldown` (16x16) and `_cooldown_edge` (16x1): clip the shade to the time left, from the bottom up, with the edge line on its top row.
+- `the_void_hotbar`, `_selection` and `_cooldown_edge` have a `_final` version for stage IV.
+- Not enough energy: tint the icon `#3D3052`.
+- Ability icons are not made yet.
+- Preview: `previews/the_void_hotbar.gif`
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.
