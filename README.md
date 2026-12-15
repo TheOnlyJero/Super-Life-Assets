@@ -433,9 +433,9 @@ Same place and size as the vanilla hotbar.
 
 ### Ability category tabs
 
-20x22, one per category, sitting above the hotbar.
+22x20, one per category, in a column flush against the left edge of the screen (x = 0), 22 px apart, centred vertically.
 
-- `the_void_tab_<name>` is the idle tab; `_selected` is animated, raised 2 px inside the same canvas, so draw both at the same position.
+- `the_void_tab_<name>` is the idle tab; `_selected` is animated and reaches 2 px further out inside the same canvas, so draw both at the same position.
 - `_final` and `_final_selected` are the dark red stage IV versions.
 - Names: `offensive`, `defensive`, `mobility`, `control_utility`, `summoning`, `ultimate`.
 - Preview: `previews/the_void_tabs.gif`
