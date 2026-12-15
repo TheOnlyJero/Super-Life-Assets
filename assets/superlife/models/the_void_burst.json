@@ -1,0 +1,33 @@
+{
+  "name": "the_void_burst",
+  "preview": "previews/the_void_burst.mp4",
+  "shape": "the 32-face shell from invisibility_bubble.json (12 pentagons, 20 triangles), used for both the orb and the dome",
+  "textures": {
+    "dome": "textures/entity/the_void_burst_dome.png (tiles; _final for stage IV)",
+    "ground_ring": "textures/particle/void_burst_shockwave_0..5.png, flat on the ground (_final for stage IV)",
+    "arms": "the_void_ground_tendrils.png (stage IV: the_void_tendrils.png)"
+  },
+  "edge_lines": {
+    "stages_1_to_3": [
+      "a04ce0",
+      "4a3cd8"
+    ],
+    "stage_4": [
+      "ee5c7e",
+      "b82650"
+    ]
+  },
+  "sequence": [
+    "charge: a small spinning orb at the chest, three tendrils of four straight pieces curling into it",
+    "burst: a short flash, the dome swells out with lit edges and the ground ring spreads under it",
+    "faces open from the top and the rest sinks into the ring",
+    "heroes are knocked back as the ring reaches them"
+  ],
+  "not_decided": [
+    "damage",
+    "knockback strength",
+    "radius",
+    "energy cost and cooldown"
+  ],
+  "note": "For the code later. The preview is a mock-up, not tested in game."
+}
