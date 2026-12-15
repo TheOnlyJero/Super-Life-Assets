@@ -575,6 +575,11 @@ The back tendrils resized and rooted in pixelated ink pools. They always point t
 Preview: `previews/the_void_border.mp4` (mock-up). Rules: `models/the_void_border.json`.
 A stepped wall of plain darkness where the Darkness ends, with tendrils inside it and black smoke rising.
 
+## The Void: light counter
+
+Preview: `previews/the_void_light_counter.mp4` (mock-up). Rules: `models/the_void_light_counter.json`.
+Inside a light hero's glow the Darkness slows to a crawl. It never retreats.
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.

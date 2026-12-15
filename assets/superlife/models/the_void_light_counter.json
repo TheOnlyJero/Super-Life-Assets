@@ -1,0 +1,15 @@
+{
+  "name": "the_void_light_counter",
+  "preview": "previews/the_void_light_counter.mp4",
+  "rules": [
+    "inside a light_manipulation hero's light the Darkness only crawls; outside it spreads normally",
+    "it never retreats: ground it has taken stays dark, even when the light moves onto it",
+    "soft white and cyan glow around the hero, smooth fade, no ring or outline",
+    "rising light_manipulation_cleanse sparkles, and more where the Darkness presses into the light"
+  ],
+  "not_decided": [
+    "light radius",
+    "how much the Darkness is slowed"
+  ],
+  "note": "For the code later. The preview is a mock-up, not tested in game; its speeds are placeholders."
+}
