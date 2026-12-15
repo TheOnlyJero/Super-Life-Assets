@@ -523,6 +523,10 @@ What a hero sees inside the Darkness. Stretch to the whole screen and draw **und
 - Near a `light_manipulation` player it wears off about 3 times faster.
 - Healing from the light or luck power clears it at once, and the ink pulls back.
 
+### Corruption effect icon
+
+`textures/mob_effect/corruption.png` (+ `.mcmeta`): 36x36, 16 frames, frametime 3. The stolen-life heart with a dark outline, ink welling up inside it, framed by the same ink as the screen background. Drawn by the game at 18x18.
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.
