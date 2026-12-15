@@ -550,6 +550,12 @@ Whatever skin the player has, the code swaps in this one, so they turn fully bla
 
 The preview (`previews/the_void_final_form.gif`) is a mock-up with no ground or block checks, and nothing is tested in game.
 
+### The Darkness spreading
+
+`models/the_void_darkness_spread.json`: growth rules for the code, with no textures. It bursts out about 30 blocks, then creeps 1 block a minute, with fingers, pull-back feelers and a smooth fade into black. In a 300x300 world, starting in the middle, the preview covers everything in about 3h 10m (without kills or slowing).
+
+Previews: `previews/the_void_darkness_spread.gif` (close up) and `the_void_darkness_world.gif` (300x300, made-up map). Both are mock-ups, not tested in game.
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.

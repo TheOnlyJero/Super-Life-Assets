@@ -1,0 +1,54 @@
+{
+ "about": "How the Darkness spreads over the ground. Rules for the code to run live, so every spread looks different. No textures. Numbers are starting values to tune.",
+ "draw": "A black shade (RGB 6,3,10) over blocks, keeping their shape. Blocks are not replaced by this effect.",
+ "units": "blocks and seconds; R is measured from where The Void awakens",
+ "radius": {
+  "formula": "R(t) = 30*(1 - exp(-t/20)) + 1.0*t/60",
+  "meaning": "a fast opening burst of about 30 blocks, then 1 block per minute",
+  "never_retreats": true,
+  "modifiers": "mob kills speed it up, player kills much more; heroes can slow it (amounts not set)"
+ },
+ "body": "Everything within R*(0.9 to 1.3) of the centre is covered. The multiplier comes from two layers of slowly changing noise (about 14 and 5 blocks wide), so the edge never holds a shape.",
+ "fingers": {
+  "what": "permanent; they burst from the edge and widen the covered area",
+  "start": "random edge point, heading outward +/- 45 degrees",
+  "width_blocks": [
+   2,
+   6
+  ],
+  "steps": [
+   6,
+   13
+  ],
+  "step_length_blocks": [
+   2,
+   4.5
+  ],
+  "behaviour": "wander up to 20 degrees a step, surge and stall, taper to a point"
+ },
+ "feelers": {
+  "what": "temporary; they lash out from the edge and pull back",
+  "length_blocks": [
+   18,
+   48
+  ],
+  "width_blocks": [
+   2,
+   5
+  ],
+  "behaviour": "curved and wriggling, out then back in",
+  "at_once": "up to about 34 on a large front"
+ },
+ "size_scaling": "early on, fingers and feelers are smaller: multiply by min(1, 0.25 + R/110)",
+ "shade": [
+  "Newly covered ground starts about 60% black and reaches full black over a short time.",
+  "Ground just outside the edge is dimmed softly (up to about 60%), fading over several blocks.",
+  "Inside, everything blends smoothly into pure black, with no hard rings."
+ ],
+ "estimate_300x300_from_centre": {
+  "edge_first_touched": "about 1h 15m",
+  "half_covered": "about 1h 34m",
+  "fully_covered": "about 3h 10m",
+  "note": "from the preview simulation, with no kills or hero slowing"
+ }
+}
