@@ -471,6 +471,15 @@ One head plus the count, suggested top right above the Darkness dial. It shows t
 - Count: vanilla font with its normal shadow, `#C48CFF` (`#EE5C7E` in stage IV), like `17/23`.
 - Preview: `previews/the_void_hero_counter.gif`
 
+### Screen tendril overlay
+
+Ink silhouettes and thorned tendrils creeping in from the screen edges, on The Void's screen only.
+
+- `the_void_overlay_1..4`: one per stage (4 is dark red). 320x180 per frame, 48 frames, 2 ticks each.
+- Stretch it to the whole screen and draw it **below** the rest of the HUD.
+- **Draw it at 80% opacity in code.** The textures are fully opaque, so the number can be changed without redoing art.
+- Preview (shown at 80%): `previews/the_void_tendril_overlay.gif`
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.
