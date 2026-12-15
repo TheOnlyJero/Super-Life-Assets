@@ -1,0 +1,37 @@
+{
+  "name": "the_void_beam",
+  "preview": "previews/the_void_beam.mp4",
+  "reference": "Minecraft Dungeons style beam: a bright core inside spinning glow layers, light spilling on the ground",
+  "palette": {
+    "stages_1_to_3": {
+      "core": "ffd6fa",
+      "mid": "a04ce0",
+      "outer": "4a3cd8"
+    },
+    "stage_4": {
+      "core": "ffdbe2",
+      "mid": "ee5c7e",
+      "outer": "b82650"
+    }
+  },
+  "parts": [
+    "core: one small solid square-section block, spinning",
+    "glow layers: flat crossed planes (no blocks), each spinning at its own speed, with blocky pulses running along them",
+    "thin bright streaks circling the beam (flat)",
+    "charge: a small spinning cube with flat squares closing in; the mouth is a small cube with a flat plane",
+    "smooth light on the ground under the beam and a soft bloom (drawn by the code); the glow is smooth, the shapes stay blocky"
+  ],
+  "sequence": [
+    "charge about 1 s",
+    "flash and the beam grows out fast",
+    "holds, then thins away",
+    "targets are knocked back"
+  ],
+  "not_decided": [
+    "damage",
+    "range",
+    "width",
+    "energy cost and cooldown"
+  ],
+  "note": "For the code later. The preview is a mock-up, not tested in game."
+}

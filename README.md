@@ -585,6 +585,11 @@ Inside a light hero's glow the Darkness slows to a crawl. It never retreats.
 Preview: `previews/the_void_burst.mp4` (mock-up). Rules: `models/the_void_burst.json`.
 A low-poly orb with tendrils curling into it bursts into a dome that opens from the top, with a ring across the ground.
 
+## The Void: Void Beam
+
+Preview: `previews/the_void_beam.mp4` (mock-up). Rules: `models/the_void_beam.json`.
+A Minecraft Dungeons style beam in the Void palette: a small spinning core inside flat spinning glow planes, with light on the ground.
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.
