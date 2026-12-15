@@ -535,6 +535,13 @@ What a hero sees inside the Darkness. Stretch to the whole screen and draw **und
 
 `textures/mob_effect/suppression.png` (+ `.mcmeta`): 36x36, 16 frames, frametime 3. A padlock in void purples: dark indigo outline on the light rim, black shadows, on the ink background. Drawn by the game at 18x18.
 
+### The Void's skin
+
+Whatever skin the player has, the code swaps in this one, so they turn fully black with two tiny pupils.
+
+- `textures/entity/the_void_skin.png` and `_final.png` (stage IV, blood red pupils): 64x64, classic player layout, which also covers the slim-arm areas.
+- `textures/entity/the_void_skin_eyes.png` and `_final.png`: only the two pupils. Draw it as an emissive layer so they glow in the dark.
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.
