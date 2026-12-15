@@ -1,0 +1,21 @@
+{
+  "name": "the_void_tendrils",
+  "preview": "previews/the_void_tendrils.mp4",
+  "note": "The preview is a mock-up drawn frame by frame. In the mod the tendrils are chains of parts, so they cannot detach.",
+  "structure": [
+    "3 big trunk tendrils grow out of The Void's back (one per pair)",
+    "2 thin tendrils grow from the end of each trunk: 6 in total",
+    "each thin tendril is a chain of parts parented to its trunk, with fixed part lengths; the first parts are locked to the trunk end",
+    "a tendril only grows longer or shorter, it never leaves its trunk"
+  ],
+  "rules": [
+    "tendrils always target the closest player or mob; random direction if nothing is close",
+    "2 tendrils hold ONE player; 6 tendrils can hold max 3 players and hit max 6",
+    "bigger mobs (Hulk, werewolf) use more tendrils, max 6; the rest strike",
+    "tendrils never pass through each other, through blocks, or through the body they grab",
+    "a tendril that grabs wraps around the body in a square ring, one on each side, at different heights",
+    "idle tendrils curl up against the back"
+  ],
+  "palette": {"stages_1_to_3": "indigo tendril texture", "stage_4": "crimson tendril texture"},
+  "not_decided": ["real rule for how many tendrils a mob needs (only one case shown)", "sounds"]
+}
