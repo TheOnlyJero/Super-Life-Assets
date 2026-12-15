@@ -1,0 +1,219 @@
+{
+ "about": "Final form (stage IV): the black skin with blood red pupils plus six tendrils on the back. A spec for the code, not a loadable model.",
+ "texture": "superlife:textures/entity/the_void_tendrils.png",
+ "texture_size": [
+  64,
+  64
+ ],
+ "uv_layout": "standard box UV; size is [length, height, depth] with length along the cube's local x",
+ "units": "model pixels, y up from the feet, player faces +z, back surface of the torso is z=-2",
+ "loop_seconds": 2.0,
+ "cubes": {
+  "seg_8x5x5": {
+   "size": [
+    8,
+    5,
+    5
+   ],
+   "uv": [
+    0,
+    0
+   ]
+  },
+  "seg_8x4x4": {
+   "size": [
+    8,
+    4,
+    4
+   ],
+   "uv": [
+    26,
+    0
+   ]
+  },
+  "thorn_3x2x2": {
+   "size": [
+    3,
+    2,
+    2
+   ],
+   "uv": [
+    50,
+    0
+   ]
+  },
+  "seg_8x3x3": {
+   "size": [
+    8,
+    3,
+    3
+   ],
+   "uv": [
+    0,
+    10
+   ]
+  },
+  "seg_8x2x2": {
+   "size": [
+    8,
+    2,
+    2
+   ],
+   "uv": [
+    22,
+    10
+   ]
+  },
+  "seg_8x1x1": {
+   "size": [
+    8,
+    1,
+    1
+   ],
+   "uv": [
+    42,
+    10
+   ]
+  },
+  "seg_7x4x4": {
+   "size": [
+    7,
+    4,
+    4
+   ],
+   "uv": [
+    0,
+    16
+   ]
+  },
+  "seg_7x3x3": {
+   "size": [
+    7,
+    3,
+    3
+   ],
+   "uv": [
+    22,
+    16
+   ]
+  },
+  "seg_7x2x2": {
+   "size": [
+    7,
+    2,
+    2
+   ],
+   "uv": [
+    42,
+    16
+   ]
+  },
+  "seg_7x1x1": {
+   "size": [
+    7,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    24
+   ]
+  }
+ },
+ "tendrils": [
+  {
+   "mirrored": true,
+   "root": [
+    3,
+    22,
+    -2
+   ],
+   "heading_deg": 66,
+   "bend_deg_per_segment": -4,
+   "sweep_back": -0.08,
+   "widths": [
+    5,
+    4,
+    3,
+    2,
+    1
+   ],
+   "segment_length": 7,
+   "phase": 0.0,
+   "hook_deg": [
+    0,
+    0,
+    0,
+    -30,
+    -85
+   ]
+  },
+  {
+   "mirrored": true,
+   "root": [
+    3,
+    18,
+    -2
+   ],
+   "heading_deg": 14,
+   "bend_deg_per_segment": 9,
+   "sweep_back": -0.12,
+   "widths": [
+    5,
+    4,
+    3,
+    2,
+    1
+   ],
+   "segment_length": 7,
+   "phase": 2.1,
+   "hook_deg": [
+    0,
+    0,
+    0,
+    25,
+    75
+   ]
+  },
+  {
+   "mirrored": true,
+   "root": [
+    2,
+    14,
+    -2
+   ],
+   "heading_deg": -38,
+   "bend_deg_per_segment": -10,
+   "sweep_back": -0.1,
+   "widths": [
+    4,
+    3,
+    2,
+    2,
+    1
+   ],
+   "segment_length": 6,
+   "phase": 4.0,
+   "hook_deg": [
+    0,
+    0,
+    0,
+    -30,
+    -80
+   ]
+  }
+ ],
+ "build": [
+  "t runs 0 to 1 over loop_seconds. side = 1 and -1 (mirrored pair). q = phase + (side<0 ? 1.9 : 0). p = root with x*side. H = heading_deg. z = -0.75.",
+  "for segment j (from 0): wave = (9+7.5j) sin(2pi t - 0.95j + q) + 2.5j sin(4pi t - 1.3j + q) + 9 sin(2pi t + q + 1.2), in degrees",
+  "if j>0: H += bend + (hook[j]-hook[j-1]) * (1 + 0.45 sin(2pi t + q + 2)). a = H + wave.",
+  "dir = normalize(cos(a)*side, sin(a), z). Then z = sweep_back*(j>0 ? 1 : 4) + 0.28 sin(2pi t - 0.9j + q + 1.6) * min(j,3)/3",
+  "cube seg_(length+1)xWxW centred halfway between p and p+dir*length, local x along dir, edge-coloured face up; then p += dir*length",
+  "segments 1 and 2 also carry thorn_3x2x2 on the outer side, angled toward the tip"
+ ],
+ "ground_and_blocks": [
+  "The tendrils are dynamic: they never pass through blocks and stay above the ground.",
+  "Check each joint from root to tip; if the next point is inside a block or below the floor, turn that segment the smallest amount (upward first) until it is clear, and carry the turn into the segments after it.",
+  "Ease the correction over a few ticks so tendrils slide along surfaces instead of snapping."
+ ]
+}

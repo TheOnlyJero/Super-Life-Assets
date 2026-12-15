@@ -542,6 +542,14 @@ Whatever skin the player has, the code swaps in this one, so they turn fully bla
 - `textures/entity/the_void_skin.png` and `_final.png` (stage IV, blood red pupils): 64x64, classic player layout, which also covers the slim-arm areas.
 - `textures/entity/the_void_skin_eyes.png` and `_final.png`: only the two pupils. Draw it as an emissive layer so they glow in the dark.
 
+### The Void's final form (stage IV)
+
+- `models/the_void_final_form.json`: six low-poly tendrils on the back, with sizes, texture positions and the motion maths. A spec for the code, not a loadable model. Use it with `the_void_skin_final.png`.
+- `textures/entity/the_void_tendrils.png`: 64x64, black with muted crimson, like the screen background.
+- **The tendrils are dynamic:** they must not go through blocks and stay above the ground.
+
+The preview (`previews/the_void_final_form.gif`) is a mock-up with no ground or block checks, and nothing is tested in game.
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.
