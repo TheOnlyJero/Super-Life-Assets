@@ -489,6 +489,18 @@ A small warning triangle while The Void pushes against the edge of the Darkness.
 - Draw it after the other HUD pieces so none of them cover it. Show it only while he is pushing.
 - Preview: `previews/the_void_border_warning.gif`
 
+### The offer (final life lost)
+
+The player is moved to an empty, fully black space they can walk on, with two pads far apart. They choose by standing on one. The Void is never named here.
+
+- Files are in `textures/entity/`.
+- `the_offer_pad_death_0..31` and `the_offer_pad_life_0..31` (64x64, about 4x4 blocks, flat on the floor). Not auto-animated: the code picks the frame, 2 ticks each, looping.
+- `the_offer_pad_{death,life}_charge_1..8`: draw over the pad while someone stands on it. The choice locks only when 8 is reached; stepping off resets it.
+- `the_offer_heart_death`, `the_offer_heart_stolen_0` and `_1` (16x16), floating above each pad. Flick to `_1` for a double heartbeat.
+- Names and tags are drawn by the code: `ACCEPT DEATH` / `FINAL REST` (left) and `STOLEN LIFE` / `AT A PRICE` (right).
+- Sparks rising from the pads are particles made in code.
+- Preview: `previews/the_offer_choice.gif`
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.
