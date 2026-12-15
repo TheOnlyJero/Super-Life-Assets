@@ -450,6 +450,14 @@ Same place and size as the vanilla hotbar.
 - Arrows held back are vanilla arrows stopped in place.
 - Preview: `previews/the_void_distance_ring.gif`
 
+### Darkness size dial
+
+37x37, suggested spot: top right of the screen. All sprites are animated.
+
+- `the_void_darkness_dial_1..4`: the dial at rest in each stage (4 is dark red).
+- `the_void_darkness_dial_spread_00..17`: used while the Darkness is spreading. Pick the number from how far it has grown: 00 is stage I size, 06 stage II, 12 stage III; after 17 switch to `_4`.
+- Preview: `previews/the_void_darkness_dial.gif`
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.
