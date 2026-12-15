@@ -440,6 +440,16 @@ Same place and size as the vanilla hotbar.
 - Names: `offensive`, `defensive`, `mobility`, `control_utility`, `summoning`, `ultimate`.
 - Preview: `previews/the_void_tabs.gif`
 
+### Absolute Distance ring
+
+41x41, centred on the crosshair, shown while the ability is on.
+
+- `the_void_distance_ring` (animated): the two turning circles.
+- `the_void_distance_shine` (animated): flickering shine, drawn over the ring only while something is being held back. It points up; rotate it about the centre toward the attacker.
+- `_final` versions are dark red for stage IV.
+- Arrows held back are vanilla arrows stopped in place.
+- Preview: `previews/the_void_distance_ring.gif`
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.
