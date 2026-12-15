@@ -424,11 +424,11 @@ Same place and size as the vanilla hotbar.
 
 ### Ability icons
 
-16x16, drawn over the slot's icon area. 9 of the first 12 are done (left: Gravity, Fear, Absolute Void).
+16x16, drawn over the slot's icon area. The first 12 are done.
 
 - `the_void_icon_<name>` is the still icon; `_selected` is animated and used while its slot is selected.
 - `_final` and `_final_selected` are the dark red stage IV versions.
-- Names: `void_burst`, `shadow_movement`, `void_sight`, `void_beam`, `void_shield`, `absolute_distance`, `void_tendrils`, `rift_slash`, `shadow_clones`.
+- Names: `void_burst`, `shadow_movement`, `void_sight`, `void_beam`, `void_shield`, `absolute_distance`, `void_tendrils`, `rift_slash`, `shadow_clones`, `gravity`, `fear`, `absolute_void`.
 - Preview: `previews/the_void_icons.gif`
 
 ## Sound credits
