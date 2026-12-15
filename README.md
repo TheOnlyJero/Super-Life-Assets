@@ -561,6 +561,10 @@ Previews: `previews/the_void_darkness_spread.gif` (close up) and `the_void_darkn
 Preview: `previews/the_void_sky.mp4` (sped up mock-up). Rules: `models/the_void_sky.json`.
 The sky turns violet, the sun becomes an eclipse and vanishes (moon and stars too), and ink with writhing tendrils boils up from The Void's direction as one connected mass.
 
+## The Void: black smoke
+
+Preview: `previews/the_void_smoke.mp4` (mock-up). Particles `void_smoke` and `void_smoke_final` (stage IV), 6 frames of 8x8 each, big to small. For the code: pick the frame by particle age, let it drift upward, hard edges, no blur.
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.
