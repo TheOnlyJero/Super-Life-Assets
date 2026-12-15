@@ -397,6 +397,7 @@ Boss bar and stage indicator (`textures/gui/sprites/`). Heroes inside the Darkne
 - `the_void_boss_bar_background`, `_progress` and `_progress_final` (130x5; progress is animated, clip it to the health left; `_final` is used in stage IV).
 - `the_void_boss_bar_tendrils_1..4` (162x17, animated): one per stage, drawn over the bar at x-16, y-6.
 - `the_void_boss_bar_cracks` (130x5, animated): on top in stage IV.
+- `the_void_boss_bar_outline` and `_final` (132x7): draw **first**, at x-1, y-1 from the bar. Preview: `previews/the_void_boss_bar_outline.png`
 - `the_void_eye_closed`, `_eye_open`, `_eye_final` (9x7): four in a row under the bar, 10 px apart. One opens per stage; all red in stage IV.
 - Preview: `previews/the_void_boss_bar.gif`
 
@@ -500,6 +501,28 @@ The player is moved to an empty, fully black space they can walk on, with two pa
 - Names and tags are drawn by the code: `ACCEPT DEATH` / `FINAL REST` (left) and `STOLEN LIFE` / `AT A PRICE` (right).
 - Sparks rising from the pads are particles made in code.
 - Preview: `previews/the_offer_choice.gif`
+
+### Darkness overlay (heroes) and Corruption
+
+What a hero sees inside the Darkness. Stretch to the whole screen and draw **under** the normal HUD. `_final` versions are for stage IV.
+
+- `the_void_darkness_shade` (320x180, 24 frames): the soft shading with a heartbeat. Always on inside.
+- `the_void_darkness_shade_racing`: the same at double speed, for 4 minutes and up.
+- `the_void_darkness_ink` (320x180, 48 frames): the creeping ink, drawn over the shading. Saved at full strength; the code sets its opacity.
+- Preview: `previews/the_void_darkness_overlay.mp4`
+
+**Corruption** (builds with time inside, never kills on its own):
+
+| Time inside | Screen | Effect |
+|---|---|---|
+| 0 to 1 min | shading only | none |
+| 1 min | ink at 60%, effect icon | Weakness |
+| 2.5 min | ink at 85% | + Slowness, longer power cooldowns |
+| 4 min+ | ink at 100%, racing heartbeat | + no natural health regen |
+
+- Outside, it wears off slowly, at half the speed it built up.
+- Near a `light_manipulation` player it wears off about 3 times faster.
+- Healing from the light or luck power clears it at once, and the ink pulls back.
 
 ## Sound credits
 
