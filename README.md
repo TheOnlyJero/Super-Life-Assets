@@ -485,7 +485,7 @@ Ink silhouettes and thorned tendrils creeping in from the screen edges, on The V
 A small warning triangle while The Void pushes against the edge of the Darkness.
 
 - `the_void_border_warning` and `_final` (stage IV): 16x16, 8 frames, 2 ticks each.
-- Centre it horizontally, 43 px above the middle of the screen (between the boss bar and the crosshair ring).
+- Centre it horizontally, with its top edge 43 px above the middle of the screen (between the boss bar and the crosshair ring).
 - Draw it after the other HUD pieces so none of them cover it. Show it only while he is pushing.
 - Preview: `previews/the_void_border_warning.gif`
 
