@@ -431,6 +431,15 @@ Same place and size as the vanilla hotbar.
 - Names: `void_burst`, `shadow_movement`, `void_sight`, `void_beam`, `void_shield`, `absolute_distance`, `void_tendrils`, `rift_slash`, `shadow_clones`, `gravity`, `fear`, `absolute_void`.
 - Preview: `previews/the_void_icons.gif`
 
+### Ability category tabs
+
+20x22, one per category, sitting above the hotbar.
+
+- `the_void_tab_<name>` is the idle tab; `_selected` is animated, raised 2 px inside the same canvas, so draw both at the same position.
+- `_final` and `_final_selected` are the dark red stage IV versions.
+- Names: `offensive`, `defensive`, `mobility`, `control_utility`, `summoning`, `ultimate`.
+- Preview: `previews/the_void_tabs.gif`
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.
