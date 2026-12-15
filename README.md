@@ -458,6 +458,19 @@ Same place and size as the vanilla hotbar.
 - `the_void_darkness_dial_spread_00..17`: used while the Darkness is spreading. Pick the number from how far it has grown: 00 is stage I size, 06 stage II, 12 stage III; after 17 switch to `_4`.
 - Preview: `previews/the_void_darkness_dial.gif`
 
+### Heroes-left counter
+
+One head plus the count, suggested top right above the Darkness dial. It shows the last hero The Void hit.
+
+- The face is that player's own skin (face and hat layer), drawn by the game at x+4, y+4 (8x8) inside the frame.
+- `the_void_hero_frame` (16x16), `_frame_hit` for the flash on a new hit, `_frame_fallen`.
+- Cracks over the face by health left: none at full, `_cracks_1` above 2/3, `_cracks_2` above 1/3, `_cracks_3` below that.
+- Fallen: face, then `_fallen_shade`, then `_cracks_fallen`, with `_frame_fallen`.
+- `the_void_hero_hit_flash`: pink over the face for the first 2 ticks or so of a hit.
+- Sprite names all start with `the_void_hero`; `_final` versions are for stage IV.
+- Count: vanilla font with its normal shadow, `#C48CFF` (`#EE5C7E` in stage IV), like `17/23`.
+- Preview: `previews/the_void_hero_counter.gif`
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.
