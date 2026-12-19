@@ -630,6 +630,11 @@ His shadow peels off the ground, slides away and stands up as a copy of him (`te
 Preview: `previews/the_void_tendril_creature.mp4` (mock-up). Rules: `models/the_void_tendril_creature.json`.
 A small-bodied spider with long legs that rises from a ground pool and hunts the closest player or mob. Vanilla-style fine texture in dark purples with pale lilac head blotches and violet eyes (`textures/entity/the_void_tendril_creature.png`, `_final.png` for stage IV in wine tones). Eight 3-part legs walk on a smooth wave; the front legs rear up to attack.
 
+## The Void: Absolute Void (Ultimate)
+
+Preview: `previews/the_void_ultimate.mp4` (mock-up). Rules: `models/the_void_ultimate.json`.
+An eclipse (a retexture of the vanilla moon, same 8x8 square and same 8 phases, `textures/environment/the_void_eclipse.png` and `_phases.png`) rises over the corrupted sky and the Darkness grows faster near him. He looks at up to 3 players one by one; a lock-on mark (`textures/particle/the_void_ultimate_mark_0..3.png`) closes in, the player vanishes, and only then a flat shadow of them (`textures/particle/the_void_banish_shadow.png`, 32x16) appears on the spot and stays for good. The void dimension and the escape rules are not designed yet.
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.

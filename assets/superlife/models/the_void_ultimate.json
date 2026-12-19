@@ -1,0 +1,28 @@
+{
+  "name": "the_void_ultimate",
+  "preview": "previews/the_void_ultimate.mp4",
+  "note": "Mock-up, not tested in game. Ultimate: Absolute Void. An eclipse over The Void's Darkness and three aimed-at players are banished, leaving their shadows behind.",
+  "textures": {
+    "eclipse": "textures/environment/the_void_eclipse.png (32x32, the vanilla moon_phases layout: an 8x8 square moon at 12,12, retextured as a black eclipse with a faint dark rim)",
+    "eclipse_phases": "textures/environment/the_void_eclipse_phases.png (128x64, same 8 phases as vanilla moon_phases.png, drop-in replacement while the ultimate is on)",
+    "mark": "textures/particle/the_void_ultimate_mark_0..3.png (16x16 lock-on brackets that close in, last frame locked)",
+    "shadow": "textures/particle/the_void_banish_shadow.png (32x16, flat blocky outline of a player lying on the ground, true player proportions, hard edges, ink)"
+  },
+  "rules": [
+    "while it is on, the vanilla sky goes dark violet and the vanilla moon is swapped for the eclipse atlas",
+    "the Darkness grows faster while it is on, but only near The Void",
+    "he turns to face each aimed-at player in turn; up to 3 players can be banished",
+    "a lock-on mark closes in over the target (about 0.5 s), the target stays where they stand",
+    "the target flickers (about 0.15 s) and vanishes to the void dimension",
+    "only after the target is fully gone, the shadow appears on that spot, lying on the ground and pointing away from The Void",
+    "the shadow is never removed, it stays as a reminder",
+    "banished players can escape, but it is very hard and they have to work together"
+  ],
+  "not_decided": [
+    "the void dimension itself",
+    "the escape rules and what teamwork is needed",
+    "how much faster the Darkness grows, and the radius around him that counts as near",
+    "duration, energy cost and cooldown",
+    "what happens to the shadow if the player escapes"
+  ]
+}
