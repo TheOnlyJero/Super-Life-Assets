@@ -620,6 +620,16 @@ While The Void dashes he leaves copies of himself: violet silhouettes with tiny 
 Preview: `previews/the_void_teleport.mp4` (mock-up). Rules: `models/the_void_teleport.json`.
 Teleport: a 64x64 ink hole full of tiny stars opens under him and at the new spot; his body folds into a point and unfolds again while ink wisps spiral in and out. Flight: he tips forward with his arms ahead and leaves ink wisps and small star glints behind (`textures/particle/the_void_trail_wisp_0..5.png`, `the_void_trail_glint_0..3.png`, `the_void_teleport_ground_0..5.png`).
 
+## The Void: Shadow Clone
+
+Preview: `previews/the_void_shadow_clone.mp4` (mock-up). Rules: `models/the_void_shadow_clone.json`.
+His shadow peels off the ground, slides away and stands up as a copy of him (`textures/entity/the_void_clone.png`). When it is defeated it collapses back into a flat shadow that dissolves in hard checkered steps (`the_void_clone_shadow_0..3.png`). A 32x32 pool marks the spot (`textures/particle/the_void_summon_ground_0..5.png`).
+
+## The Void: Tendril Creature
+
+Preview: `previews/the_void_tendril_creature.mp4` (mock-up). Rules: `models/the_void_tendril_creature.json`.
+A small-bodied spider with long legs that rises from a ground pool and hunts the closest player or mob. Vanilla-style fine texture in dark purples with pale lilac head blotches and violet eyes (`textures/entity/the_void_tendril_creature.png`, `_final.png` for stage IV in wine tones). Eight 3-part legs walk on a smooth wave; the front legs rear up to attack.
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.

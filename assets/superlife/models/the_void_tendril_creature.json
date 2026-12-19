@@ -1,0 +1,102 @@
+{
+  "name": "the_void_tendril_creature",
+  "preview": "previews/the_void_tendril_creature.mp4",
+  "note": "Mock-up, not tested in game. Spider summon; hunts the closest player or mob.",
+  "textures": {
+    "normal": "textures/entity/the_void_tendril_creature.png (64x64, vanilla-style fine noise in dark purple-greys, pale lilac blotches on the head, violet eyes)",
+    "final_form": "textures/entity/the_void_tendril_creature_final.png (same layout, dark wine tones, rose eyes)",
+    "ground": "textures/particle/the_void_summon_ground_0..5.png (32x32 pool it rises from)"
+  },
+  "model": {
+    "ground_y": 24,
+    "note": "MC model space: y down, -z forward. Legs are parented to the body and never detach.",
+    "boxes_x_y_z_w_h_d_uv": {
+      "body": [
+        -2,
+        12,
+        -6,
+        4,
+        4,
+        7,
+        "uv 0,0"
+      ],
+      "hub": [
+        -2.5,
+        10,
+        -3,
+        5,
+        2,
+        5,
+        "uv 0,21"
+      ],
+      "palp_left": [
+        -3,
+        13,
+        -7,
+        1,
+        5,
+        1,
+        "uv 32,21"
+      ],
+      "palp_right": [
+        2,
+        13,
+        -7,
+        1,
+        5,
+        1,
+        "uv 32,21"
+      ]
+    },
+    "legs": {
+      "count": 8,
+      "hips_x": "+-2 at y 11",
+      "hip_z": [
+        -2,
+        -1,
+        0,
+        1
+      ],
+      "yaw_deg": [
+        -68,
+        -28,
+        22,
+        62
+      ],
+      "segments": [
+        {
+          "len": 14,
+          "thick": 3,
+          "down_deg": -42,
+          "uv_right": "0,31",
+          "uv_left": "32,31"
+        },
+        {
+          "len": 18,
+          "thick": 3,
+          "down_deg": 62,
+          "uv_right": "0,37",
+          "uv_left": "0,43"
+        },
+        {
+          "len": 6,
+          "thick": 2,
+          "down_deg": 82,
+          "uv": "36,37"
+        }
+      ]
+    }
+  },
+  "animation": [
+    "walk: each leg swings +-15 degrees and lifts about 17 degrees on a smooth wave, phases 0, 180, 90, 270 degrees, stride length matched to speed, body bobs 0.35 px",
+    "speed eases in and out over 0.6 s",
+    "attack: the front legs rear up and strike three times"
+  ],
+  "rules": [
+    "rises from a ground pool, walks to the closest player or mob, attacks, then sinks back"
+  ],
+  "not_decided": [
+    "health, damage, speed, count and duration",
+    "energy cost and cooldown"
+  ]
+}

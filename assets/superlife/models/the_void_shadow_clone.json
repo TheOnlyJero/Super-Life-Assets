@@ -1,0 +1,19 @@
+{
+  "name": "the_void_shadow_clone",
+  "preview": "previews/the_void_shadow_clone.mp4",
+  "note": "Mock-up, not tested in game. Summon: a copy of The Void peels off his shadow.",
+  "textures": {
+    "clone": "textures/entity/the_void_clone.png (64x64, player skin layout, ink with violet pupils)",
+    "shadow": "textures/entity/the_void_clone_shadow_0..3.png (32x32, flat shadow lying on the ground, 4 dither steps for the collapse)",
+    "ground": "textures/particle/the_void_summon_ground_0..5.png (32x32 pool at the summon spot)"
+  },
+  "rules": [
+    "the shadow lifts off The Void's feet, slides to the spot, then the clone tips upright from lying flat (pitch -90 to 0 degrees over about 0.5 s)",
+    "the clone fights next to him with the player model",
+    "when it is defeated it collapses into its shadow with a hard 4x4 dither dissolve (swap the clone_shadow textures 0..3 by age), then the pool fades"
+  ],
+  "not_decided": [
+    "clone health, damage, count and duration",
+    "energy cost and cooldown"
+  ]
+}
