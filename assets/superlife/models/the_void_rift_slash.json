@@ -1,0 +1,22 @@
+{
+  "name": "the_void_rift_slash",
+  "preview": "previews/the_void_rift_slash.mp4",
+  "note": "The preview is a mock-up. Vanilla look: hard pixels, low poly, no straight glow lines.",
+  "parts": [
+    "a big clawed tendril from the trunk on The Void's back rears up, then sweeps diagonally; the claw is three flat low-poly blades",
+    "the rift: a jagged flat crack in the air, bright pixel rim around a black void with tiny twinkling stars",
+    "flat low-poly shards of broken space drift out of it",
+    "blocky stepped light on the ground under it (smooth fades only for light)"
+  ],
+  "sequence": [
+    "wind-up about 0.7 s",
+    "slash about 0.9 s: the crack grows behind the claw; heroes it passes are hit and knocked back",
+    "snaps open a little too wide with a flash, settles and pulses",
+    "heals from both ends toward the middle; shards are pulled back in"
+  ],
+  "palette": {
+    "stages_1_to_3": {"rim": "ffd6fa / a04ce0", "void": "07030c / 1c0c34"},
+    "stage_4": {"rim": "ffdbe2 / ee5c7e", "void": "07030c / 2a0716"}
+  },
+  "not_decided": ["damage, range and how long the rift stays", "sounds"]
+}

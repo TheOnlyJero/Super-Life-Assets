@@ -595,6 +595,11 @@ A Minecraft Dungeons style beam in the Void palette: a small spinning core insid
 Preview: `previews/the_void_tendrils.mp4` (mock-up). Rules: `models/the_void_tendrils.json`.
 Three big trunks grow from his back and six thin tendrils grow from their ends. Two tendrils hold one player, bigger mobs need more (max 6), and they never go through each other or through bodies.
 
+## The Void: Rift Slash
+
+Preview: `previews/the_void_rift_slash.mp4` (mock-up). Rules: `models/the_void_rift_slash.json`.
+A clawed tendril slashes the air and leaves a jagged crack in space: a pixel rim around a black void with tiny stars, with low-poly shards drifting out. It heals from both ends.
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.
