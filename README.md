@@ -605,6 +605,11 @@ A clawed tendril slashes the air and leaves a jagged crack in space: a pixel rim
 Preview: `previews/the_void_shield.mp4` (mock-up). Rules: `models/the_void_shield.json`.
 A retexture of the Magnetic Shield and Invisibility Bubble: the same closed see-through shell (bubble shape, scaled 1.3), same hexagon mapping and ripples, in The Void's violet and ink, with no edge line. Under it a 64x64 pool texture (`textures/particle/the_void_shield_ground.png`) lies flat on the ground and is wider than the shell. Textures: `textures/entity/the_void_shield*.png`.
 
+## The Void: Absolute Distance
+
+Preview: `previews/the_void_absolute_distance.mp4` (mock-up). Rules: `models/the_void_absolute_distance.json`.
+Two 64x64 pixel rings turn in opposite directions on the ground under The Void (`textures/particle/the_void_distance_ring_outer.png`, `_ring_inner.png`). Things that enter them slow down more the closer they get, with violet specks around them. A flickering shine (`_shine_0.png`, `_shine_1.png`) lights the ring toward each attacker while something is held back.
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.

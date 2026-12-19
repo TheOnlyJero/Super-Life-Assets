@@ -1,0 +1,22 @@
+{
+  "name": "the_void_absolute_distance",
+  "preview": "previews/the_void_absolute_distance.mp4",
+  "note": "Mock-up, not tested in game. Ground effect under The Void while Absolute Distance is on. The HUD ring around the crosshair is separate.",
+  "textures": {
+    "ring_outer": "textures/particle/the_void_distance_ring_outer.png (64x64 = 4x4 blocks, flat on the ground, dithered ink disc, 8 dashes with ticks; turns slowly one way)",
+    "ring_inner": "textures/particle/the_void_distance_ring_inner.png (64x64, 12 dashes and a dither band; turns the other way, a bit faster)",
+    "shine": "textures/particle/the_void_distance_shine_0.png and _1.png (64x64, an arc of the ring pointing along +x; rotate it to face each attacker and swap the two frames fast, with short gaps, so it flickers)"
+  },
+  "rules": [
+    "rings grow in over about 0.5 s and shrink out over about 0.5 s",
+    "anything that enters the rings slows more the closer it gets (speed falls with the square of the distance left, never fully stopping in the preview)",
+    "small violet specks gather around each held thing, more the slower it is",
+    "the shine shows only while something is inside the rings, toward that thing"
+  ],
+  "not_decided": [
+    "field radius (textures can be stretched)",
+    "how slow things get",
+    "duration, cost and cooldown",
+    "what happens to held things when it ends"
+  ]
+}
