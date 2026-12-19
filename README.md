@@ -615,6 +615,11 @@ Two 64x64 pixel rings turn in opposite directions on the ground under The Void (
 Preview: `previews/the_void_afterimage.mp4` (mock-up). Rules: `models/the_void_afterimage.json`.
 While The Void dashes he leaves copies of himself: violet silhouettes with tiny pale pupils that dissolve in hard checkered steps (`textures/entity/the_void_afterimage_0..7.png`, swap the texture by age). Dark pixel puffs burst at the start and end of the dash.
 
+## The Void: Teleport and flight trail
+
+Preview: `previews/the_void_teleport.mp4` (mock-up). Rules: `models/the_void_teleport.json`.
+Teleport: a 64x64 ink hole full of tiny stars opens under him and at the new spot; his body folds into a point and unfolds again while ink wisps spiral in and out. Flight: he tips forward with his arms ahead and leaves ink wisps and small star glints behind (`textures/particle/the_void_trail_wisp_0..5.png`, `the_void_trail_glint_0..3.png`, `the_void_teleport_ground_0..5.png`).
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.

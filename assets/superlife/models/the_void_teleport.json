@@ -1,0 +1,23 @@
+{
+  "name": "the_void_teleport",
+  "preview": "previews/the_void_teleport.mp4",
+  "note": "Mock-up, not tested in game. Teleport (Shadow Movement) and flight trail. Palette only: 07030c, 26208c, 4a3cd8, 7a34c4, a04ce0, d066f0, f48cf0, ffd6fa.",
+  "textures": {
+    "hole": "textures/particle/the_void_teleport_ground_0..5.png (64x64 = 4x4 blocks, flat on the ground; ink hole full of tiny stars with a violet rim; frames open (0..2), hold (3), close (4..5), about 0.13 s each)",
+    "wisp": "textures/particle/the_void_trail_wisp_0..5.png (8x8 particle, ink comma shape with a violet rim on top, head to the right; 6 frames shrink and thin; rotate it to point along its movement)",
+    "glint": "textures/particle/the_void_trail_glint_0..3.png (8x8 particle, small plus-shaped twinkle, violet to pink, 4 frames)"
+  },
+  "teleport": [
+    "a hole opens under him at the start and at the end, together",
+    "his body folds into a point at the middle of his body in about 0.35 s while wisps spiral into it",
+    "at the new spot the hole opens and he unfolds from a point in about 0.35 s while wisps spiral out"
+  ],
+  "flight": [
+    "he lifts off in about 0.7 s, tips forward about 66 degrees, arms out in front",
+    "wisps are left behind every 0.03 s, shrinking over about 0.75 s; a glint every 0.07 s lasting about 0.4 s"
+  ],
+  "not_decided": [
+    "teleport range and cooldown",
+    "flight speed and height"
+  ]
+}
