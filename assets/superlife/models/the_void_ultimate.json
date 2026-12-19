@@ -11,18 +11,20 @@
   "rules": [
     "while it is on, the vanilla sky goes dark violet and the vanilla moon is swapped for the eclipse atlas",
     "the Darkness grows faster while it is on, but only near The Void",
-    "he turns to face each aimed-at player in turn; up to 3 players can be banished",
-    "a lock-on mark closes in over the target (about 0.5 s), the target stays where they stand",
+    "he turns to face the target, tilts his body and points at them (animation `the_void_absolute_void_aim`); he must keep aiming at them for 2 s",
+    "the lock-on mark shows only while he aims and closes in over the whole 2 s; the target stays where they stand until it locks",
+    "up to 3 players can be banished, one after the other",
     "the target flickers (about 0.15 s) and vanishes to the void dimension",
     "only after the target is fully gone, the shadow appears on that spot, lying on the ground and pointing away from The Void",
     "the shadow is never removed, it stays as a reminder",
     "banished players can escape, but it is very hard and they have to work together"
   ],
   "not_decided": [
-    "the void dimension itself",
-    "the escape rules and what teamwork is needed",
     "how much faster the Darkness grows, and the radius around him that counts as near",
     "duration, energy cost and cooldown",
-    "what happens to the shadow if the player escapes"
-  ]
+    "what happens to the shadow if the player escapes",
+    "what happens to the aim if the target leaves line of sight or he is interrupted",
+    "see the void dimension concept (marked TBD) in README"
+  ],
+  "void_dimension_concept_tbd": "Concept only, not designed or built: see the section 'The Void dimension (concept, TBD)' in README.md"
 }

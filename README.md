@@ -632,18 +632,43 @@ A small-bodied spider with long legs that rises from a ground pool and hunts the
 
 ## The Void: Absolute Void (Ultimate)
 
-Preview: `previews/the_void_ultimate.mp4` (mock-up). Rules: `models/the_void_ultimate.json`.
-An eclipse (a retexture of the vanilla moon, same 8x8 square and same 8 phases, `textures/environment/the_void_eclipse.png` and `_phases.png`) rises over the corrupted sky and the Darkness grows faster near him. He looks at up to 3 players one by one; a lock-on mark (`textures/particle/the_void_ultimate_mark_0..3.png`) closes in, the player vanishes, and only then a flat shadow of them (`textures/particle/the_void_banish_shadow.png`, 32x16) appears on the spot and stays for good. The void dimension and the escape rules are not designed yet.
+Preview: `previews/the_void_ultimate.mp4` (mock-up). Rules: `models/the_void_ultimate.json`. Aim animation: `the_void_absolute_void_aim`.
+He has to aim at each target for 2 s (body tilted, arm pointing, the mark closing in the whole time). An eclipse (a retexture of the vanilla moon, same 8x8 square and same 8 phases, `textures/environment/the_void_eclipse.png` and `_phases.png`) rises over the corrupted sky and the Darkness grows faster near him. He looks at up to 3 players one by one; a lock-on mark (`textures/particle/the_void_ultimate_mark_0..3.png`) closes in, the player vanishes, and only then a flat shadow of them (`textures/particle/the_void_banish_shadow.png`, 32x16) appears on the spot and stays for good. The void dimension and the escape rules are not designed yet.
 
 ## The Void: Player animations
 
-Player Animation Library files in `assets/superlife/player_animations/`, mock-up previews in `previews/`. Not tested in game. They use the same bones as the other powers (`body`, `head`, `right_arm`, `left_arm`, `right_leg`, `left_leg`), keyframes every 0.05 s. Head keyframes are offsets, so add the player look direction in code. The body is lifted with `body` position keys: drop them if the code already raises the player.
+Player Animation Library files in `assets/superlife/player_animations/`, mock-up previews in `previews/` (`the_void_casts.mp4` shows all the cast animations). Not tested in game. They use the same bones as the other powers (`body`, `head`, `right_arm`, `left_arm`, `right_leg`, `left_leg`), keyframes every 0.05 s. Head keyframes are offsets, so add the player look direction in code. The body is lifted with `body` position keys: drop them if the code already raises the player.
 
 | Animation id | Loop | Length | Play when |
 | --- | --- | --- | --- |
 | `the_void_awakening` | holds last frame | 3.6 s | The Awakening. Hunched and trembling until 1.0 s, snaps upright at 1.0 s (eyes flare), rises about 11 px by 2.6 s, settles into the float pose by 3.6 s. Then switch to the float idle. |
 | `the_void_float_idle` | yes | 2.4 s | Hovering. Raises the model about 9 px (starts exactly where the Awakening ends). Preview `previews/the_void_float_flight.mp4`. |
 | `the_void_flight` | yes | 1.6 s | Flying. Tips forward about 55 degrees, arms straight ahead, legs flutter behind. Raises the model about 9 px. The game moves the player. |
+| `the_void_void_burst` | no | 1.2 s | Void Burst. Gathers the orb at the chest, throws both arms wide at 0.6 s (the burst). |
+| `the_void_shadow_movement` | no | 0.8 s | Shadow Movement. Folds in, arms crossed, head down, held 0.25 to 0.55 s. The code folds the body into a point (the teleport effect). |
+| `the_void_void_sight` | holds last frame | 1.4 s | Void Sight. Right hand to the brow, head up, eyes open wide. Holds while the sight is on; blend back to the float idle when it ends. |
+| `the_void_void_beam` | holds last frame | 0.7 s | Void Beam. Both arms straight ahead, hands together, braced. Holds (with a slight shake) while the beam is firing. |
+| `the_void_void_shield` | holds last frame | 0.7 s | Void Shield. Arms forward and apart, palms out. Holds while the shield is up. The bubble opens at about 0.25 s. |
+| `the_void_absolute_distance` | holds last frame | 0.8 s | Absolute Distance. Turns and holds one hand out flat to stop things, the other arm back. Holds while the slowdown is on; the ring opens at about 0.3 s. |
+| `the_void_void_tendrils` | no | 1.4 s | Void Tendrils. Arches back with arms swept behind, shuddering as the three trunks grow from his back (starts at 0.5 s). |
+| `the_void_rift_slash` | no | 0.9 s | Rift Slash. Winds up high on the right, slashes down and across, the crack opens at 0.38 s. |
+| `the_void_shadow_clones` | no | 1.2 s | Shadow Clones. Points both hands at the ground (0.45 to 0.7 s) while the shadow peels off, then lifts them as the copy stands up (0.95 s). |
+| `the_void_gravity` | no | 1.3 s | Gravity. Raises both hands overhead, then pushes them down hard at 0.82 s (crush). |
+| `the_void_fear` | no | 1.2 s | Fear. Leans back with arms spread, then lurches toward the target with reaching hands at 0.78 s. |
+| `the_void_absolute_void` | holds last frame | 2.4 s | Absolute Void. Rises and throws both arms to the sky, head back, held while the eclipse is on. The eclipse starts at about 1.0 s. |
+| `the_void_absolute_void_aim` | holds last frame | 0.8 s | Absolute Void: aim. Aiming at one target for 2 s before the banish lands. The body tilts forward and to the side, the right arm points straight at them. Add the turn toward the target in code (rotate the player to face them); hold until the mark locks. |
+
+## The Void dimension (concept, TBD)
+
+Concept from Jero, not designed or built yet. Players cannot beat The Void with weapons or armor inside it; they escape by finding each other, pulling each other out of their darkness and reversing the eclipse together.
+
+- **Arrival:** a flat, pitch-black dimension (black fog, almost no light, the square black eclipse overhead). Each player spawns apart, behind their own standing shadow, facing away from the center. Damage, block breaking and pearl or chorus escapes are disabled.
+- **Phase 1, break the isolation:** faint particle trails or silhouettes of the other trapped players show through the fog. Walking up and right-clicking (or standing close for a few seconds) breaks the dark tether and pulls both into the same space, with a soft sound.
+- **Phase 2, reclaim the standing shadows:** each shadow stays on the ground, stretching away from The Void's gaze. One player stays in his line of sight to hold the lock-on mark while teammates crouch on or use the shadows to stabilize them. A reclaimed shadow stops its stepped dissolve and snaps back to the player's feet, clearing slowness and darkness.
+- **Phase 3, force the break:** all reclaimed players gather at the center under the eclipse and sneak together (or right-click the center rift at the same time). Once every player is linked, the eclipse atlas runs backward through its 8 phase cuts from the empty new-moon frame, a screen flash and sound burst play, and everyone goes back to the Overworld.
+- **Failure rule:** a player who drifts too far from the group, or stays locked on too long with no teammate stepping in, has their shadow finish its stepped dissolve and is sent back to their starting spawn in the dimension, so a teammate has to pull them out again.
+
+Not decided: ranges, timings, how many seconds of standing close, the sounds, the dimension's size, and what the shadow dissolve textures look like in this dimension (the current banish shadow does not dissolve).
 
 ## Sound credits
 
