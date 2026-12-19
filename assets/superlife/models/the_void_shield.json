@@ -1,0 +1,30 @@
+{
+  "name": "the_void_shield",
+  "preview": "previews/the_void_shield.mp4",
+  "note": "A retexture of the Magnetic Shield and Invisibility Bubble. Same code path, new textures. The preview is a mock-up, not tested in game.",
+  "model": "models/invisibility_bubble.json, scaled 1.3 (radius about 25, about 3 blocks wide), centered 16 px above the feet, closed all around, see-through, both sides",
+  "no_lines": "No bright line along the edges (the other shields have one). Not used: the_void_shield_lines.png (made in case it is wanted later).",
+  "textures": {
+    "shell": "textures/entity/the_void_shield.png (128x128, hexagon pattern, tiles; map flat on each face at about 2.4 texture px per model px, like invisibility_bubble.png)",
+    "field_line": "textures/entity/the_void_shield_lines.png (16x64, unused for now)",
+    "ripple": "textures/entity/the_void_shield_ripple_0..7.png (32x32, about 0.07 s per frame, placed where a hit lands)",
+    "ground": "textures/particle/the_void_shield_ground.png (64x64 = 4x4 blocks, flat on the ground under The Void, wider than the shell; 1 texture px = 1/16 block like vanilla)"
+  },
+  "sequence": [
+    "ground pool grows from the middle (code scales it)",
+    "shell opens at about 0.9 s in the preview, growing over 0.3 s with a small overshoot",
+    "a ripple plays on each hit and the ground rim flashes",
+    "shell closes in 0.3 s when it ends"
+  ],
+  "palette": {
+    "stages_1_to_3": "1c0c34 ink cells, a04ce0 lines, f48cf0 / ffd6fa ripples",
+    "stage_4": "not made yet (crimson b82650 / ee5c7e / 881a3e)"
+  },
+  "not_decided": [
+    "hits it can take",
+    "damage absorbed",
+    "duration",
+    "energy cost and cooldown",
+    "what happens when it breaks"
+  ]
+}

@@ -600,6 +600,11 @@ Three big trunks grow from his back and six thin tendrils grow from their ends. 
 Preview: `previews/the_void_rift_slash.mp4` (mock-up). Rules: `models/the_void_rift_slash.json`.
 A clawed tendril slashes the air and leaves a jagged crack in space: a pixel rim around a black void with tiny stars, with low-poly shards drifting out. It heals from both ends.
 
+## The Void: Shield
+
+Preview: `previews/the_void_shield.mp4` (mock-up). Rules: `models/the_void_shield.json`.
+A retexture of the Magnetic Shield and Invisibility Bubble: the same closed see-through shell (bubble shape, scaled 1.3), same hexagon mapping and ripples, in The Void's violet and ink, with no edge line. Under it a 64x64 pool texture (`textures/particle/the_void_shield_ground.png`) lies flat on the ground and is wider than the shell. Textures: `textures/entity/the_void_shield*.png`.
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.
