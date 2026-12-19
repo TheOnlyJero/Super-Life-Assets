@@ -1,0 +1,28 @@
+{
+  "name": "The Void dimension",
+  "preview": "previews/the_void_dimension.mp4",
+  "note": "Mock-up preview, checked in stills only, never tested in game. Reuses existing assets. Numbers are not decided.",
+  "textures": [
+    "textures/environment/the_void_dimension_floor.png (new, 16x16, near-black violet, tiled)",
+    "textures/environment/the_void_eclipse_phases.png (square black moon, atlas frames 4,5,6,7,0 on the reversal)",
+    "textures/particle/the_void_trail_wisp_0..5.png (tether trails and tether-break burst)",
+    "textures/particle/the_void_banish_shadow.png and the_void_banish_shadow_dissolve_0..3.png (lying shadows)",
+    "textures/particle/the_void_ultimate_mark_0..3.png (lock-on held in phase 2)",
+    "textures/entity/the_offer_pad_life_0..31.png and _charge_1..8.png (center rift and its charge rings)",
+    "textures/entity/the_void_skin.png (standing shadow silhouette)"
+  ],
+  "rules": [
+    "Look: flat dimension, near-black violet floor, black violet sky, thick ground fog, square eclipse overhead (sky and fog are code settings, no asset)",
+    "Arrival: each player spawns apart facing away from the center, with a standing shadow behind them (Void skin silhouette)",
+    "Phase 1: wisp trails link trapped players; when two meet the tether bursts into wisps and breaks",
+    "Phase 2: shadows lie flat on the ground pointing away from the center and run the 4 dissolve steps; one player holds the lock-on mark while teammates crouch on shadows; a reclaimed shadow slides to the owner's feet and stops dissolving",
+    "Phase 3: all reclaimed players gather on the center rift (offer pad swirl) and crouch together; charge rings fill 1 to 8; the eclipse runs frames 4,5,6,7,0 from the empty new moon, white flash, back to the Overworld",
+    "Failure: a player who drifts too far or stays locked on too long has their shadow finish the dissolve and is sent back to their dimension spawn",
+    "Damage, block breaking and pearl or chorus escapes disabled; the dimension is not beatable with weapons"
+  ],
+  "not_decided": [
+    "Dimension size, ranges, timings, durations",
+    "Sky and fog exact colors and values",
+    "Sounds for this dimension (vanilla only, see sound plan)"
+  ]
+}
