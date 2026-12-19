@@ -635,6 +635,14 @@ A small-bodied spider with long legs that rises from a ground pool and hunts the
 Preview: `previews/the_void_ultimate.mp4` (mock-up). Rules: `models/the_void_ultimate.json`.
 An eclipse (a retexture of the vanilla moon, same 8x8 square and same 8 phases, `textures/environment/the_void_eclipse.png` and `_phases.png`) rises over the corrupted sky and the Darkness grows faster near him. He looks at up to 3 players one by one; a lock-on mark (`textures/particle/the_void_ultimate_mark_0..3.png`) closes in, the player vanishes, and only then a flat shadow of them (`textures/particle/the_void_banish_shadow.png`, 32x16) appears on the spot and stays for good. The void dimension and the escape rules are not designed yet.
 
+## The Void: Player animations
+
+Player Animation Library files in `assets/superlife/player_animations/`, mock-up previews in `previews/`. Not tested in game. They use the same bones as the other powers (`body`, `head`, `right_arm`, `left_arm`, `right_leg`, `left_leg`), keyframes every 0.05 s. Head keyframes are offsets, so add the player look direction in code. The body is lifted with `body` position keys: drop them if the code already raises the player.
+
+| Animation id | Loop | Length | Play when |
+| --- | --- | --- | --- |
+| `the_void_awakening` | holds last frame | 3.6 s | The Awakening. Hunched and trembling until 1.0 s, snaps upright at 1.0 s (eyes flare), rises about 11 px by 2.6 s, settles into the float pose by 3.6 s. Then switch to the float idle. |
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.
