@@ -610,6 +610,11 @@ A retexture of the Magnetic Shield and Invisibility Bubble: the same closed see-
 Preview: `previews/the_void_absolute_distance.mp4` (mock-up). Rules: `models/the_void_absolute_distance.json`.
 Two 64x64 pixel rings turn in opposite directions on the ground under The Void (`textures/particle/the_void_distance_ring_outer.png`, `_ring_inner.png`). Things that enter them slow down more the closer they get, with violet specks around them. A flickering shine (`_shine_0.png`, `_shine_1.png`) lights the ring toward each attacker while something is held back.
 
+## The Void: Afterimage
+
+Preview: `previews/the_void_afterimage.mp4` (mock-up). Rules: `models/the_void_afterimage.json`.
+While The Void dashes he leaves copies of himself: violet silhouettes with tiny pale pupils that dissolve in hard checkered steps (`textures/entity/the_void_afterimage_0..7.png`, swap the texture by age). Dark pixel puffs burst at the start and end of the dash.
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.
