@@ -642,6 +642,8 @@ Player Animation Library files in `assets/superlife/player_animations/`, mock-up
 | Animation id | Loop | Length | Play when |
 | --- | --- | --- | --- |
 | `the_void_awakening` | holds last frame | 3.6 s | The Awakening. Hunched and trembling until 1.0 s, snaps upright at 1.0 s (eyes flare), rises about 11 px by 2.6 s, settles into the float pose by 3.6 s. Then switch to the float idle. |
+| `the_void_float_idle` | yes | 2.4 s | Hovering. Raises the model about 9 px (starts exactly where the Awakening ends). Preview `previews/the_void_float_flight.mp4`. |
+| `the_void_flight` | yes | 1.6 s | Flying. Tips forward about 55 degrees, arms straight ahead, legs flutter behind. Raises the model about 9 px. The game moves the player. |
 
 ## Sound credits
 
