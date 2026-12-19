@@ -1,0 +1,21 @@
+{
+  "name": "the_void_gravity",
+  "preview": "previews/the_void_effects.mp4",
+  "note": "Mock-up, not tested in game. Gravity: a crushing slam that presses targets down.",
+  "textures": {
+    "crater": "textures/particle/the_void_gravity_crater.png (64x64 ground decal: jagged ink crater with cracks, dithered edge)",
+    "dust": "textures/particle/the_void_gravity_dust_0..3.png (8x8, 4 frames, ink specks falling)"
+  },
+  "rules": [
+    "cast animation `the_void_gravity`: hands overhead, then slammed down at 0.82 s",
+    "at 0.82 s the crater decal appears under the targets in 4 dither steps (about 0.1 s each) and stays about 2 s, then fades out the same way",
+    "targets in the area are pressed down into a crouch (arms low, head down) for as long as the effect lasts, about 0.25 s to get down and 0.5 s to get up",
+    "ink specks fall onto them from about 46 px up while it lasts",
+    "stage IV: crimson crater and specks"
+  ],
+  "not_decided": [
+    "area size, damage, slow or jump block strength, duration",
+    "energy cost and cooldown",
+    "what it does to mobs and flying players"
+  ]
+}

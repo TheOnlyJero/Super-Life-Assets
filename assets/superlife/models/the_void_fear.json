@@ -1,0 +1,21 @@
+{
+  "name": "the_void_fear",
+  "preview": "previews/the_void_effects.mp4",
+  "note": "Mock-up, not tested in game. Fear: eyes open in the dark around the victim and stare at them.",
+  "textures": {
+    "eye": "textures/particle/the_void_fear_eye_0..3.png (9x9, the same eye as the HUD stage eyes, lids opening from frame 0 to 3). Blink order: 0,1,2,3,2,0"
+  },
+  "rules": [
+    "cast animation `the_void_fear`: he leans back with arms spread, then lurches toward the target at 0.78 s",
+    "from 0.78 s the eyes appear around the victim one after another (about 0.12 s apart), at random heights and about 25 to 40 px away, facing the victim",
+    "each eye opens, blinks now and then, and closes before it disappears (about 2.4 s)",
+    "the victim cowers: arms up in front of the face, head turning side to side, shaking, body stepping back about 5 px",
+    "the Fear mob effect icon and the heartbeat screen overlay already exist",
+    "stage IV: the eyes are the crimson (final) eye"
+  ],
+  "not_decided": [
+    "number of eyes, range, duration",
+    "what the effect does to the victim in game (movement, aim, sprint)",
+    "energy cost and cooldown"
+  ]
+}

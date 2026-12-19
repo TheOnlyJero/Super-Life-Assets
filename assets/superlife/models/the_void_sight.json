@@ -1,0 +1,20 @@
+{
+  "name": "the_void_sight",
+  "preview": "previews/the_void_effects.mp4",
+  "note": "Mock-up, not tested in game. Void Sight: The Void sees players through walls as ink silhouettes.",
+  "textures": {
+    "silhouette": "textures/entity/the_void_skin.png (reused, nothing new): the player's own model in the Void skin, ink black with two tiny glowing pupils"
+  },
+  "rules": [
+    "only The Void's client sees it",
+    "every player in range is drawn through walls as the black Void-skin silhouette with two violet pupils",
+    "the silhouettes fade in about 0.6 s after the cast starts, pulse slowly (about 15 percent) and fade out over about 0.6 s when the sight ends",
+    "the cast animation `the_void_void_sight` is held while the sight is on",
+    "pupils turn blood red in stage IV like the Void skin"
+  ],
+  "not_decided": [
+    "range, duration, energy cost and cooldown",
+    "whether mobs show",
+    "whether players in the light (light_manipulation) are hidden"
+  ]
+}

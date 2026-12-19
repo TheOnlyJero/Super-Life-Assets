@@ -679,6 +679,13 @@ Not decided: ranges, timings, how many seconds of standing close, the sounds, th
 `models/the_void_first_person.json` holds the arm positions and timings for 18 animations (idle, flight, awakening, the 12 casts, the Absolute Void aim, final transformation and death), same names and timings as the third-person ones. Both arms are ink black (the Void skin), the offhand is empty. Keys are every 0.05 s and include the shake. Preview: `previews/the_void_first_person.mp4` (a mock-up, not in-game footage).
 
 
+## The Void: Void Sight, Gravity and Fear
+
+Preview: `previews/the_void_effects.mp4` (mock-up, one clip with the three). Rules: `models/the_void_sight.json`, `models/the_void_gravity.json`, `models/the_void_fear.json`.
+- **Void Sight:** players are drawn through walls as the black Void-skin silhouettes with two violet pupils, pulsing slowly. No new texture.
+- **Gravity:** a jagged ink crater decal (`textures/particle/the_void_gravity_crater.png`, 64x64) appears under the targets as he slams his hands down, they are pressed into a crouch, and ink specks fall on them (`the_void_gravity_dust_0..3.png`, 8x8).
+- **Fear:** eyes open in the dark around the victim and stare (`the_void_fear_eye_0..3.png`, the same eye as the HUD stage eyes), while the victim cowers.
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.
