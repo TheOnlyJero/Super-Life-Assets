@@ -686,6 +686,10 @@ Preview: `previews/the_void_effects.mp4` (mock-up, one clip with the three). Rul
 - **Gravity:** a jagged ink crater decal (`textures/particle/the_void_gravity_crater.png`, 64x64) appears under the targets as he slams his hands down, they are pressed into a crouch, and ink specks fall on them (`the_void_gravity_dust_0..3.png`, 8x8).
 - **Fear:** eyes open in the dark around the victim and stare (`the_void_fear_eye_0..3.png`, the same eye as the HUD stage eyes), while the victim cowers.
 
+## The Void: Sounds (vanilla only)
+
+`models/the_void_sounds.json` lists, for every Void event, which vanilla sound to play, when, and at what pitch and volume. There are no new sound files. Everything is kept low (pitch 0.5 to 0.8), dry and sparse so it sounds void-ish and empty; subtitles are the vanilla ones. There is no boss music: the Darkness ambient loop is the music. Not tested in game, so listen and adjust the pitch first.
+
 ## Sound credits
 
 All files were edited for the mod (trimmed, mixed, made mono, volume changed). This is a personal, non-commercial project.

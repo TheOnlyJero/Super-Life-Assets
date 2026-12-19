@@ -1,0 +1,78 @@
+{
+  "name": "the_void_sounds",
+  "note": "No new sound files. Everything uses vanilla sounds, played by the code at these pitches and volumes so it sounds empty and low (dry, no cheerful tones). Subtitles are the vanilla ones. Not tested in game.",
+  "rules": [
+    "pitch is kept low (0.5 to 0.8) and nothing is layered above volume 1.0",
+    "ambient sounds are quiet and sparse; silence is part of the sound",
+    "if a sound feels too normal, lower the pitch first, then the volume",
+    "stage IV: same sounds, pitch 0.1 lower, volume 0.1 louder"
+  ],
+  "events": {
+    "awakening": [
+      {"at": 0.0, "sound": "minecraft:entity.warden.emerge", "volume": 1.0, "pitch": 0.5},
+      {"at": 1.0, "sound": "minecraft:entity.warden.sonic_charge", "volume": 0.7, "pitch": 0.5},
+      {"at": 1.25, "sound": "minecraft:block.sculk_catalyst.bloom", "volume": 1.0, "pitch": 0.5}
+    ],
+    "darkness_ambient_loop": [
+      {"sound": "minecraft:ambient.basalt_deltas.loop", "loop": true, "volume": 0.35, "pitch": 0.5},
+      {"sound": "minecraft:entity.warden.heartbeat", "volume": 0.6, "pitch": 0.8, "note": "same beat as the screen heartbeat overlay; faster with Corruption"}
+    ],
+    "border_push_back": [
+      {"sound": "minecraft:entity.warden.attack_impact", "volume": 0.6, "pitch": 0.5},
+      {"sound": "minecraft:block.sculk.spread", "volume": 0.8, "pitch": 0.6}
+    ],
+    "void_burst": [{"at": 0.6, "sound": "minecraft:entity.warden.sonic_boom", "volume": 0.8, "pitch": 0.6}],
+    "shadow_movement": [
+      {"sound": "minecraft:entity.enderman.teleport", "volume": 0.7, "pitch": 0.5, "note": "at both ends"}
+    ],
+    "void_sight": [{"sound": "minecraft:entity.warden.listening", "volume": 0.7, "pitch": 0.7}],
+    "void_beam": [
+      {"at": 0.0, "sound": "minecraft:entity.warden.sonic_charge", "volume": 0.8, "pitch": 0.5},
+      {"at": 0.4, "sound": "minecraft:block.beacon.ambient", "loop": true, "volume": 0.5, "pitch": 0.5, "note": "while the beam is on"}
+    ],
+    "void_shield": [
+      {"at": 0.25, "sound": "minecraft:block.respawn_anchor.charge", "volume": 0.8, "pitch": 0.5},
+      {"sound": "minecraft:block.sculk_sensor.clicking", "volume": 0.6, "pitch": 0.5, "note": "on each hit it takes"}
+    ],
+    "absolute_distance": [
+      {"at": 0.3, "sound": "minecraft:block.conduit.activate", "volume": 0.7, "pitch": 0.5},
+      {"sound": "minecraft:block.conduit.ambient", "loop": true, "volume": 0.3, "pitch": 0.5}
+    ],
+    "void_tendrils": [
+      {"at": 0.5, "sound": "minecraft:entity.warden.tendril_clicks", "volume": 1.0, "pitch": 0.6},
+      {"at": 0.5, "sound": "minecraft:block.sculk_catalyst.bloom", "volume": 0.7, "pitch": 0.5}
+    ],
+    "rift_slash": [
+      {"at": 0.38, "sound": "minecraft:entity.player.attack.sweep", "volume": 0.9, "pitch": 0.5},
+      {"at": 0.38, "sound": "minecraft:entity.warden.attack_impact", "volume": 0.5, "pitch": 0.7}
+    ],
+    "shadow_clones": [{"at": 0.95, "sound": "minecraft:block.sculk_shrieker.shriek", "volume": 0.4, "pitch": 0.6}],
+    "gravity": [
+      {"at": 0.82, "sound": "minecraft:entity.generic.explode", "volume": 0.6, "pitch": 0.5},
+      {"at": 0.82, "sound": "minecraft:entity.warden.step", "volume": 1.0, "pitch": 0.5}
+    ],
+    "fear": [
+      {"at": 0.78, "sound": "minecraft:entity.elder_guardian.curse", "volume": 0.4, "pitch": 0.5},
+      {"note": "each eye opening", "sound": "minecraft:entity.enderman.stare", "volume": 0.3, "pitch": 0.6}
+    ],
+    "absolute_void": [
+      {"at": 1.0, "sound": "minecraft:entity.wither.spawn", "volume": 0.5, "pitch": 0.5, "note": "the eclipse starts"},
+      {"sound": "minecraft:entity.warden.heartbeat", "volume": 0.8, "pitch": 0.7, "note": "while he aims, one beat per 0.5 s, faster toward the lock"},
+      {"note": "lock lands", "sound": "minecraft:block.end_portal_frame.fill", "volume": 0.9, "pitch": 0.5},
+      {"note": "target vanishes", "sound": "minecraft:entity.enderman.teleport", "volume": 0.9, "pitch": 0.5},
+      {"note": "shadow appears 0.15 s later", "sound": "minecraft:entity.warden.dig", "volume": 0.5, "pitch": 0.5}
+    ],
+    "final_transformation": [
+      {"at": 0.5, "sound": "minecraft:entity.warden.heartbeat", "volume": 1.0, "pitch": 0.6, "note": "repeat while he convulses, faster"},
+      {"at": 2.3, "sound": "minecraft:entity.warden.roar", "volume": 1.0, "pitch": 0.5},
+      {"at": 2.3, "sound": "minecraft:entity.ender_dragon.growl", "volume": 0.6, "pitch": 0.5}
+    ],
+    "death": [
+      {"at": 0.3, "sound": "minecraft:entity.warden.hurt", "volume": 1.0, "pitch": 0.5},
+      {"at": 2.5, "sound": "minecraft:entity.warden.agitated", "volume": 0.8, "pitch": 0.5, "note": "the scream at the sky"},
+      {"at": 7.55, "sound": "minecraft:entity.warden.step", "volume": 1.0, "pitch": 0.5, "note": "the thud when he hits the ground"},
+      {"at": 8.2, "note": "nothing: silence after he lies still"}
+    ],
+    "boss_music": "none; the Darkness ambient loop is the music"
+  }
+}
