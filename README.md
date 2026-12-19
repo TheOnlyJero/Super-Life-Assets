@@ -657,6 +657,7 @@ Player Animation Library files in `assets/superlife/player_animations/`, mock-up
 | `the_void_fear` | no | 1.2 s | Fear. Leans back with arms spread, then lurches toward the target with reaching hands at 0.78 s. |
 | `the_void_absolute_void` | holds last frame | 2.4 s | Absolute Void. Rises and throws both arms to the sky, head back, held while the eclipse is on. The eclipse starts at about 1.0 s. |
 | `the_void_absolute_void_aim` | holds last frame | 0.8 s | Absolute Void: aim. Aiming at one target for 2 s before the banish lands. The body tilts forward and to the side, the right arm points straight at them. Add the turn toward the target in code (rotate the player to face them); hold until the mark locks. |
+| `the_void_final_transformation` | holds last frame | 4.4 s | Final transformation. Clutches himself and convulses (0.5 to 1.9 s, shaking gets harder), straightens, bursts open at 2.3 s (head back, arms wide): grow the six tendrils and play the roar then. Settles into the final-form float pose by 4.4 s. Preview `previews/the_void_final_transformation.mp4`. |
 
 ## The Void dimension (concept, TBD)
 
@@ -667,6 +668,8 @@ Concept from Jero, not designed or built yet. Players cannot beat The Void with 
 - **Phase 2, reclaim the standing shadows:** each shadow stays on the ground, stretching away from The Void's gaze. One player stays in his line of sight to hold the lock-on mark while teammates crouch on or use the shadows to stabilize them. A reclaimed shadow stops its stepped dissolve and snaps back to the player's feet, clearing slowness and darkness.
 - **Phase 3, force the break:** all reclaimed players gather at the center under the eclipse and sneak together (or right-click the center rift at the same time). Once every player is linked, the eclipse atlas runs backward through its 8 phase cuts from the empty new-moon frame, a screen flash and sound burst play, and everyone goes back to the Overworld.
 - **Failure rule:** a player who drifts too far from the group, or stays locked on too long with no teammate stepping in, has their shadow finish its stepped dissolve and is sent back to their starting spawn in the dimension, so a teammate has to pull them out again.
+
+For the failure rule there is a dissolving version of the banish shadow: `textures/particle/the_void_banish_shadow_dissolve_0..3.png` (32x16, same outline, 4 hard checkered steps, swap by age). The Overworld shadow (`the_void_banish_shadow.png`) never dissolves.
 
 Not decided: ranges, timings, how many seconds of standing close, the sounds, the dimension's size, and what the shadow dissolve textures look like in this dimension (the current banish shadow does not dissolve).
 
